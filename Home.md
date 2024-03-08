@@ -1,4 +1,5 @@
-Welcome to the wing-combo wiki!
+> [!IMPORTANT]
+> For more information about the Toolauth project in general, visit the [description site](https://github.com/Toolauth/site).
 
 This **Combined Use Feather Wing board** is the main flagship of the _Toolauth_ Project. It is designed to be a compliant [Adafruit Feather Wing](https://learn.adafruit.com/adafruit-feather/feather-specification) so that any microcontroller that is also compliant with the Feather specification may act as the processing unit and provide network communication.
 

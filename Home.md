@@ -15,8 +15,8 @@ The circuit board can:
 * [Power itself off the connected tool's power supply][Power-Required]
 * [Communicate via WiFi, using the central Feather][Communications]
 
-[Tool-Control]: /Toolauth/wing-combo/wiki/Tool-Control.md
-[Electric-Current]: /Toolauth/wing-combo/wiki/Electric-Current.md
-[RFID-Reader]: /Toolauth/wing-combo/wiki/RFID-Reader.md
-[Power-Required]: /Toolauth/wing-combo/wiki/Power-Required.md
-[Communications]: /Toolauth/wing-combo/wiki/Communications.md
+[Tool-Control]: /assets/wiki/Tool-Control.md
+[Electric-Current]: /assets/wiki/Electric-Current.md
+[RFID-Reader]: /assets/wiki/RFID-Reader.md
+[Power-Required]: /assets/wiki/Power-Required.md
+[Communications]: /assets/wiki/Communications.md

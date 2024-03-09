@@ -1,4 +1,4 @@
-## RFID Reader
+<!-- RFID Reader -->
 
 > [!CAUTION]
 > This section is incomplete.

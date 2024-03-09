@@ -1,4 +1,4 @@
-## Power Required
+<!-- Power Required -->
 
 > [!CAUTION]
 > This section is incomplete.

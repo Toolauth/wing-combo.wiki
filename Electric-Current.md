@@ -1,4 +1,4 @@
-## Tool Electric Current Monitoring
+<!-- Tool Electric Current Monitoring -->
 
 > [!CAUTION]
 > This section is incomplete.

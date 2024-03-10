@@ -5,6 +5,7 @@ https://docs.github.com/en/get-started/writing-on-github/getting-started-with-wr
 
 > [!IMPORTANT]
 > This Wiki describes the [wing-combo](https://github.com/Toolauth/wing-combo) board only. 
+> 
 > For more information about the [_Toolauth_ project](https://github.com/Toolauth/site) in general, visit the [main site](https://toolauth.github.io/site/).
 
 This **Combined Use Feather Wing board** is the main flagship of the _Toolauth_ project. It is designed to be a compliant [Adafruit Feather Wing](https://learn.adafruit.com/adafruit-feather/feather-specification) so that any microcontroller that is also compliant with the Feather specification may act as the processing unit and provide network communication.

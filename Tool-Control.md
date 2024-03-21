@@ -10,6 +10,12 @@
 In order to control a tool, add an appropriate contactor and use it to link the tool to power (this is the Stage 3 relay, as described below). Then, the contactor will be activated by power running from the two wires labeled `OUT` on the Wing Combo board. 
 
 # Three Stages of Relays
+Three layers of relays work to coordinate control of the tool. More details on each of the layers are provided below.
+
+Considering the several inputs to control the tool, the following logic diagram may help clarify the various ways that the tool can be turned ON or OFF. All controls to start the tool are in the green area. All the controls to stop the tool are in the red area. The three stages of relays are all represented in the magenta, SR-Latch area.
+![logic diagram, tool-control inputs](./img/logic.png)
+
+
 
 ## First Stage || two relays
 Two relays that are actived directly by the microcontroller. They act as the `SET` and `RESET` controls of a classic [set-reset latch](https://en.wikipedia.org/wiki/Flip-flop_(electronics)#Simple_set-reset_latches) that enables the tool to be turned on. This stage is also able to interrupted by the E-Stops.

@@ -1,0 +1,876 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   width="844.6203"
+   height="412.7554"
+   viewBox="-0.5 -0.5 844.62031 412.7554"
+   animation="{&quot;meta&quot;:{&quot;version&quot;:20230504,&quot;patch&quot;:1},&quot;page&quot;:{&quot;animationInfo&quot;:{}},&quot;infos&quot;:[{&quot;cell&quot;:{&quot;id&quot;:&quot;0&quot;,&quot;parentId&quot;:null,&quot;childrenIds&quot;:[&quot;1&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;1&quot;,&quot;parentId&quot;:&quot;0&quot;,&quot;childrenIds&quot;:[&quot;qAA5lH56HYY55fxUQBfS-4&quot;,&quot;qAA5lH56HYY55fxUQBfS-5&quot;,&quot;qAA5lH56HYY55fxUQBfS-6&quot;,&quot;qAA5lH56HYY55fxUQBfS-7&quot;,&quot;qAA5lH56HYY55fxUQBfS-15&quot;,&quot;qAA5lH56HYY55fxUQBfS-8&quot;,&quot;qAA5lH56HYY55fxUQBfS-9&quot;,&quot;qAA5lH56HYY55fxUQBfS-12&quot;,&quot;qAA5lH56HYY55fxUQBfS-13&quot;,&quot;qAA5lH56HYY55fxUQBfS-14&quot;,&quot;qAA5lH56HYY55fxUQBfS-10&quot;,&quot;qAA5lH56HYY55fxUQBfS-11&quot;,&quot;qAA5lH56HYY55fxUQBfS-16&quot;,&quot;qAA5lH56HYY55fxUQBfS-17&quot;,&quot;qAA5lH56HYY55fxUQBfS-19&quot;,&quot;qAA5lH56HYY55fxUQBfS-20&quot;,&quot;qAA5lH56HYY55fxUQBfS-18&quot;,&quot;qAA5lH56HYY55fxUQBfS-27&quot;,&quot;qAA5lH56HYY55fxUQBfS-28&quot;,&quot;qAA5lH56HYY55fxUQBfS-30&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-4&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;jyH9enGAubne.QD2&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;jyH9enGAubne.QD3&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-5&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;mxgraph.basic.octagon2&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;vlUDenGAubne.QE3&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;vlUDenGAubne.QE4&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-6&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;jyH9enGAubne.QD2&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;jyH9enGAubne.QD3&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-7&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;parallelogram&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;Bk9DenGAubne.QGC&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;Bk9DenGAubne.QGD&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-15&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-8&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;mxgraph.electrical.logic_gates.logic_gate&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;ErnDenGAubne.QGQ&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;ErnDenGAubne.QGR&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-9&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;G0IjenGAubne.QHk&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;G0IjenGAubne.QHl&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-12&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-13&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-14&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-10&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;mxgraph.electrical.logic_gates.logic_gate&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;KWcjenGAubne.QHq&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;KWcjenGAubne.QHr&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-11&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-16&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;mxgraph.electrical.logic_gates.logic_gate&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;_qATenGAubne.QJM&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;_qATenGAubne.QJN&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-17&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;mxgraph.electrical.logic_gates.logic_gate&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;ujQTenGAubne.QJa&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;ejQTenGAubne.QJb&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-19&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-20&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-18&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;mxgraph.electrical.logic_gates.logic_gate&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;.5YTenGAubne.QJg&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;.5YTenGAubne.QJh&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-27&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-28&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;mxgraph.electrical.logic_gates.inverting_contact&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;YTVzenGAubne.QLK&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;YTVzenGAubne.QLL&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-30&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;hexagon&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;EJoLenGAubne.QM0&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;EJoLenGAubne.QM1&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}}],&quot;pageMeta&quot;:{&quot;audios&quot;:[],&quot;videos&quot;:[],&quot;characters&quot;:[],&quot;video_duration&quot;:1,&quot;page_width&quot;:1100,&quot;page_height&quot;:850,&quot;page_hash&quot;:&quot;e7920471-3d0d-4249-9ee4-13786797eb35&quot;}}"
+   id="svg42"
+   sodipodi:docname="logic.svg"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   inkscape:export-filename="logic.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <sodipodi:namedview
+     id="namedview42"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="0.93207247"
+     inkscape:cx="304.1609"
+     inkscape:cy="259.10002"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg42" />
+  <defs
+     id="defs2">
+    <style
+       type="text/css"
+       id="style1">ul { margin-top: 0px; margin-bottom: 10px; }&#10;ol { margin-top: 0px; margin-bottom: 10px; }&#10;.h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6 { margin-bottom: .5rem; font-weight: 500; line-height: 1.2; }&#10;h1, h2, h3, h4, h5, h6 { margin-top: 0; margin-bottom: .5rem; }&#10;.h1, h1 { font-size: 2.5rem; }&#10;h2 { font-size: 1.5em; font-weight: bold; }&#10;h3 { font-size: 1.17em; font-weight: bold; }&#10;.h4, h4 { font-size: 1.5rem; }&#10;.h5, h5 { font-size: 1.25rem; }&#10;.h6, h6 { font-size: 1rem; }&#10;p { margin-top: 0; margin-bottom: 1rem; }&#10;a { color: #007bff; }&#10;</style>
+    <style
+       type="text/css"
+       id="style2">@import url(&quot;https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap&quot;);&#10;@import url(&quot;https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap&quot;);&#10;</style>
+  </defs>
+  <g
+     id="g19"
+     transform="translate(32.017576,48.015544)">
+    <g
+       shape-node=""
+       id="g2"
+       style="fill:#ff2426;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"
+       transform="translate(-19.487401,-40.487401)">
+      <circle
+         cell-id="qAA5lH56HYY55fxUQBfS-4"
+         cx="60.5"
+         cy="310.5"
+         fill="#ffffff"
+         stroke="#000000"
+         pointer-events="all"
+         id="ellipse2"
+         r="39.5"
+         style="fill:#ff2426;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
+    </g>
+    <g
+       shape-node=""
+       text-node=""
+       id="g4"
+       transform="translate(-15.487401,-44.487401)"
+       style="stroke-width:4.0252;stroke-dasharray:none">
+      <g
+         cell-id="qAA5lH56HYY55fxUQBfS-4"
+         transform="translate(-0.5,-0.5)"
+         id="g3"
+         style="stroke-width:4.0252;stroke-dasharray:none">
+        <switch
+           cell-id="qAA5lH56HYY55fxUQBfS-4"
+           id="switch3"
+           style="stroke-width:4.0252;stroke-dasharray:none">
+          <foreignObject
+             cell-id="qAA5lH56HYY55fxUQBfS-4"
+             style="overflow: visible; text-align: left;"
+             pointer-events="none"
+             width="100%"
+             height="100%"
+             requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+            <xhtml:div
+               style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 77px; height: 1px; padding-top: 311px; margin-left: 22px;">
+              <xhtml:div
+                 style="box-sizing: border-box; font-size: 0; text-align: center; ">
+                <xhtml:div
+                   ani=""
+                   style="display: inline-block; font-size: 18px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2000000000000002; pointer-events: all; word-break: break-word; white-space: normal; word-wrap: normal; ">
+                  <xhtml:font
+                     style="font-size: 18px">   Red       Button</xhtml:font>
+                </xhtml:div>
+              </xhtml:div>
+            </xhtml:div>
+          </foreignObject>
+          <svg
+             width="100%"
+             height="100%"
+             version="1.1"
+             id="svg3"
+             style="stroke-width:4.0252;stroke-dasharray:none">
+            <defs
+               id="defs3">
+              <path
+                 id="_xSLenGAubne.QM2"
+                 d="m 23.975,309.09995 h 73.037499 m -73.037499,21.6 h 73.037499" />
+            </defs>
+            <text
+               fill="#000000"
+               font-size="18px"
+               font-family="Helvetica, 'VP Default'"
+               font-weight="400"
+               id="text3"
+               style="stroke-width:4.0252;stroke-dasharray:none"><textPath
+                 xlink:href="#_xSLenGAubne.QM2"
+                 id="textPath3"><tspan
+                   xml:space="preserve"
+                   id="tspan3"
+                   style="stroke-width:4.0252;stroke-dasharray:none">   Red       Button</tspan></textPath></text>
+          </svg>
+        </switch>
+      </g>
+    </g>
+  </g>
+  <g
+     shape-node=""
+     id="g5"
+     style="fill:#d70000;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"
+     transform="translate(-7.4698248,-30.471857)">
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-5"
+       d="m 170,356 h 33 l 23,23 v 33 l -23,23 h -33 l -23,-23 v -33 z"
+       fill="#ffffff"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="all"
+       id="path4"
+       style="fill:#d70000;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-5"
+       d="m 171.62104,359.88067 h 29.75792 l 20.74037,20.74037 v 29.75792 l -20.74037,20.74037 h -29.75792 l -20.74037,-20.74037 v -29.75792 z"
+       fill="#ffffff"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="all"
+       id="path47"
+       style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:4.0252;stroke-dasharray:none;stroke-opacity:1" />
+  </g>
+  <g
+     shape-node=""
+     text-node=""
+     id="g7"
+     transform="translate(-7.4698248,-34.471857)"
+     style="fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">
+    <g
+       cell-id="qAA5lH56HYY55fxUQBfS-5"
+       transform="translate(-0.5,-0.5)"
+       id="g6"
+       style="fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">
+      <switch
+         cell-id="qAA5lH56HYY55fxUQBfS-5"
+         id="switch5"
+         style="fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">
+        <foreignObject
+           cell-id="qAA5lH56HYY55fxUQBfS-5"
+           style="overflow: visible; text-align: left;"
+           pointer-events="none"
+           width="100%"
+           height="100%"
+           requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+          <xhtml:div
+             style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 77px; height: 1px; padding-top: 396px; margin-left: 148px;">
+            <xhtml:div
+               style="box-sizing: border-box; font-size: 0; text-align: center; ">
+              <xhtml:div
+                 ani=""
+                 style="display: inline-block; font-size: 18px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2000000000000002; pointer-events: all; word-break: break-word; white-space: normal; word-wrap: normal; ">
+                <xhtml:font
+                   style="font-size: 18px">E-Stop</xhtml:font>
+              </xhtml:div>
+            </xhtml:div>
+          </xhtml:div>
+        </foreignObject>
+        <svg
+           width="100%"
+           height="100%"
+           version="1.1"
+           id="svg5"
+           style="fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">
+          <defs
+             id="defs5">
+            <path
+               id="gJSLenGAubne.QM3"
+               d="m 158.97501,404.89994 h 55.0375" />
+          </defs>
+          <text
+             fill="#000000"
+             font-size="18px"
+             font-family="Helvetica, 'VP Default'"
+             font-weight="400"
+             id="text5"
+             style="fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"><textPath
+               xlink:href="#gJSLenGAubne.QM3"
+               startOffset="50%"
+               text-anchor="middle"
+               id="textPath5"><tspan
+                 xml:space="preserve"
+                 id="tspan5"
+                 style="fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">E-Stop</tspan></textPath></text>
+        </svg>
+      </switch>
+    </g>
+  </g>
+  <g
+     shape-node=""
+     id="g8"
+     style="fill:#84ff75;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"
+     transform="translate(-7.4698248,-30.471857)">
+    <circle
+       cell-id="qAA5lH56HYY55fxUQBfS-6"
+       cx="60.5"
+       cy="81.5"
+       fill="#ffffff"
+       stroke="#000000"
+       pointer-events="all"
+       id="ellipse7"
+       r="39.5"
+       style="fill:#84ff75;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     text-node=""
+     id="g10"
+     transform="translate(-7.4698248,-30.471857)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <g
+       cell-id="qAA5lH56HYY55fxUQBfS-6"
+       transform="translate(-0.5,-0.5)"
+       id="g9"
+       style="stroke-width:4.0252;stroke-dasharray:none">
+      <switch
+         cell-id="qAA5lH56HYY55fxUQBfS-6"
+         id="switch8"
+         style="stroke-width:4.0252;stroke-dasharray:none">
+        <foreignObject
+           cell-id="qAA5lH56HYY55fxUQBfS-6"
+           style="overflow: visible; text-align: left;"
+           pointer-events="none"
+           width="100%"
+           height="100%"
+           requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+          <xhtml:div
+             style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 77px; height: 1px; padding-top: 81px; margin-left: 22px;">
+            <xhtml:div
+               style="box-sizing: border-box; font-size: 0; text-align: center; ">
+              <xhtml:div
+                 ani=""
+                 style="display: inline-block; font-size: 18px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2000000000000002; pointer-events: all; word-break: break-word; white-space: normal; word-wrap: normal; ">
+                <xhtml:font
+                   style="font-size: 18px"> Green  Button</xhtml:font>
+              </xhtml:div>
+            </xhtml:div>
+          </xhtml:div>
+        </foreignObject>
+        <svg
+           width="100%"
+           height="100%"
+           version="1.1"
+           id="svg8"
+           style="stroke-width:4.0252;stroke-dasharray:none">
+          <defs
+             id="defs8">
+            <path
+               id="QJSLenGAubne.QM4"
+               d="M 30.475,79.099951 H 90.512503 M 30.475,100.69995 h 60.037503" />
+          </defs>
+          <text
+             fill="#000000"
+             font-size="18px"
+             font-family="Helvetica, 'VP Default'"
+             font-weight="400"
+             id="text8"
+             style="stroke-width:4.0252;stroke-dasharray:none"><textPath
+               xlink:href="#QJSLenGAubne.QM4"
+               id="textPath8"><tspan
+                 xml:space="preserve"
+                 id="tspan8"
+                 style="stroke-width:4.0252;stroke-dasharray:none"> Green  Button</tspan></textPath></text>
+        </svg>
+      </switch>
+    </g>
+  </g>
+  <g
+     shape-node=""
+     id="g11"
+     style="fill:#d5dada;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"
+     transform="translate(-7.4698248,-30.471857)">
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-7"
+       d="m 127,271 20,-60 h 100 l -20,60 z"
+       fill="#ffffff"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="all"
+       id="path10"
+       style="fill:#d5dada;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     text-node=""
+     id="g13"
+     transform="translate(-7.4698248,-30.471857)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <g
+       cell-id="qAA5lH56HYY55fxUQBfS-7"
+       transform="translate(-0.5,-0.5)"
+       id="g12"
+       style="stroke-width:4.0252;stroke-dasharray:none">
+      <switch
+         cell-id="qAA5lH56HYY55fxUQBfS-7"
+         id="switch11"
+         style="stroke-width:4.0252;stroke-dasharray:none">
+        <foreignObject
+           cell-id="qAA5lH56HYY55fxUQBfS-7"
+           style="overflow: visible; text-align: left;"
+           pointer-events="none"
+           width="100%"
+           height="100%"
+           requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+          <xhtml:div
+             style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 241px; margin-left: 128px;">
+            <xhtml:div
+               style="box-sizing: border-box; font-size: 0; text-align: center; ">
+              <xhtml:div
+                 ani=""
+                 style="display: inline-block; font-size: 18px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2000000000000002; pointer-events: all; word-break: break-word; white-space: normal; word-wrap: normal; ">
+                <xhtml:font
+                   style="font-size: 18px">      Bypass       Key</xhtml:font>
+              </xhtml:div>
+            </xhtml:div>
+          </xhtml:div>
+        </foreignObject>
+        <svg
+           width="100%"
+           height="100%"
+           version="1.1"
+           id="svg11"
+           style="stroke-width:4.0252;stroke-dasharray:none">
+          <defs
+             id="defs11">
+            <path
+               id="wJSLenGAubne.QM5"
+               d="m 129.97501,239.09995 h 114.05 m -114.05,21.6 h 114.05" />
+          </defs>
+          <text
+             fill="#000000"
+             font-size="18px"
+             font-family="Helvetica, 'VP Default'"
+             font-weight="400"
+             id="text11"
+             style="stroke-width:4.0252;stroke-dasharray:none"><textPath
+               xlink:href="#wJSLenGAubne.QM5"
+               id="textPath11"><tspan
+                 xml:space="preserve"
+                 id="tspan11"
+                 style="stroke-width:4.0252;stroke-dasharray:none">      Bypass            Key</tspan></textPath></text>
+        </svg>
+      </switch>
+    </g>
+  </g>
+  <g
+     shape-node=""
+     id="g14"
+     transform="translate(-7.4698248,-30.471857)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-15"
+       d="m 270,217 h -5.75 q -5.75,0 -5.75,10 v 7 q 0,7 -10,7 H 237"
+       fill="none"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="stroke"
+       id="path13"
+       style="stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     id="g15"
+     transform="translate(-7.4698248,-30.471857)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-8"
+       d="m 350,202 h 20 M 270,187 h 23 m -23,30 h 23"
+       fill="none"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="all"
+       id="path14"
+       style="stroke-width:4.0252;stroke-dasharray:none" />
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-8"
+       d="m 310,172 c 17.47,0.56 33.06,12.25 40,30 -6.94,17.75 -22.53,29.44 -40,30 h -25 c 10.72,-18.56 10.72,-41.44 0,-60 z"
+       fill="#ffffff"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="all"
+       id="path15"
+       style="fill:#ff7575;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     id="g16"
+     transform="matrix(0.82396128,0,0,1,13.74284,-30.471857)"
+     style="fill:#392c2c;fill-opacity:1;stroke-width:4.43439;stroke-dasharray:none">
+    <rect
+       cell-id="qAA5lH56HYY55fxUQBfS-9"
+       x="0.5"
+       y="136"
+       width="120"
+       height="60"
+       rx="10.922843"
+       ry="9"
+       fill="#ffffff"
+       stroke="#000000"
+       pointer-events="all"
+       id="rect15"
+       style="fill:#392c2c;fill-opacity:1;stroke-width:4.43439;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     text-node=""
+     id="g18"
+     transform="translate(6.5301747,-30.471857)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <g
+       cell-id="qAA5lH56HYY55fxUQBfS-9"
+       transform="translate(-0.5,-0.5)"
+       id="g17"
+       style="stroke-width:4.0252;stroke-dasharray:none">
+      <switch
+         cell-id="qAA5lH56HYY55fxUQBfS-9"
+         id="switch16"
+         style="stroke-width:4.0252;stroke-dasharray:none">
+        <foreignObject
+           cell-id="qAA5lH56HYY55fxUQBfS-9"
+           style="overflow: visible; text-align: left;"
+           pointer-events="none"
+           width="100%"
+           height="100%"
+           requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+          <xhtml:div
+             style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 166px; margin-left: 2px;">
+            <xhtml:div
+               style="box-sizing: border-box; font-size: 0; text-align: center; ">
+              <xhtml:div
+                 ani=""
+                 style="display: inline-block; font-size: 18px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2000000000000002; pointer-events: all; word-break: break-word; white-space: normal; word-wrap: normal; ">
+                <xhtml:font
+                   style="font-size: 18px">ESP32 Enabled</xhtml:font>
+              </xhtml:div>
+            </xhtml:div>
+          </xhtml:div>
+        </foreignObject>
+        <svg
+           width="100%"
+           height="100%"
+           version="1.1"
+           id="svg16"
+           style="stroke-width:4.0252;stroke-dasharray:none">
+          <defs
+             id="defs16">
+            <path
+               id="oJSLenGAubne.QM6"
+               d="M 27.9625,164.09995 H 94.025 m -66.0625,21.6 H 94.025" />
+          </defs>
+          <text
+             fill="#000000"
+             font-size="18px"
+             font-family="Helvetica, 'VP Default'"
+             font-weight="400"
+             id="text16"
+             style="stroke-width:4.0252;stroke-dasharray:none"><textPath
+               xlink:href="#oJSLenGAubne.QM6"
+               id="textPath16"
+               style="fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">ESP32 Enabled</textPath></text>
+        </svg>
+      </switch>
+    </g>
+  </g>
+  <path
+     cell-id="qAA5lH56HYY55fxUQBfS-12"
+     d="m 239.53018,91.528143 h 5.75 q 5.75,0 5.75,9.999997 v 45 q 0,10 5.75,10 h 5.75"
+     fill="none"
+     stroke="#000000"
+     stroke-miterlimit="10"
+     pointer-events="stroke"
+     id="path18"
+     style="stroke-width:4.0252;stroke-dasharray:none" />
+  <path
+     cell-id="qAA5lH56HYY55fxUQBfS-12"
+     d="m 555.20018,196.52814 -11.23774,-0.001 c -3.83334,-4e-4 -5.74325,3.33333 -5.75,10 l -0.0704,69.501 c -0.007,6.66666 -1.91667,10 -5.75,10 H 388.53018"
+     fill="none"
+     stroke="#000000"
+     stroke-miterlimit="10"
+     pointer-events="stroke"
+     id="path46"
+     sodipodi:nodetypes="cssssc"
+     style="stroke-width:4.0252;stroke-dasharray:none" />
+  <g
+     shape-node=""
+     id="g20"
+     transform="translate(-7.4698248,-30.471857)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-13"
+       d="m 147,107 h -13.5 q -10,0 -10,-10 v -8 q 0,-8 -10,-8 H 100"
+       fill="none"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="stroke"
+       id="path19"
+       style="stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     id="g21"
+     transform="translate(-7.4698248,-30.471857)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-14"
+       d="m 147,137 h -6.6 q -6.6,0 -6.6,10 v 9.5 q 0,9.5 -6.4,9.5 H 121"
+       fill="none"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="stroke"
+       id="path20"
+       style="stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     id="g22"
+     transform="translate(-7.4698248,-30.471857)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-10"
+       d="m 227,122 h 20 M 147,107 h 20 m -20,30 h 20"
+       fill="none"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="all"
+       id="path21"
+       style="stroke-width:4.0252;stroke-dasharray:none" />
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-10"
+       d="m 167,92 h 30 c 16.57,0 30,13.43 30,30 0,16.57 -13.43,30 -30,30 h -30 z"
+       fill="#ffffff"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="all"
+       id="path22"
+       style="fill:#82bfff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     id="g27"
+     transform="translate(-7.4698248,-30.471857)"
+     style="stroke-width:4.0252;stroke-dasharray:none" />
+  <g
+     shape-node=""
+     id="g28"
+     transform="translate(-7.4698248,-30.471857)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-20"
+       d="m 270,331.5 -73,0.5 c -6.66651,0.0457 -10,3.33333 -10,10 v 14"
+       fill="none"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="stroke"
+       id="path28"
+       sodipodi:nodetypes="cssc"
+       style="stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     id="g30"
+     transform="translate(-7.4698248,-30.471857)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-18"
+       d="m 350,316.5 h 20 m -100,-15 h 23 m -23,30 h 23"
+       fill="none"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="all"
+       id="path29"
+       style="stroke-width:4.0252;stroke-dasharray:none" />
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-18"
+       d="m 310,286.5 c 17.47,0.56 33.06,12.25 40,30 -6.94,17.75 -22.53,29.44 -40,30 h -25 c 10.72,-18.56 10.72,-41.44 0,-60 z"
+       fill="#ffffff"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="all"
+       id="path30"
+       style="fill:#ff7575;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     id="g32"
+     style="fill:#fbff62;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"
+     transform="translate(-0.12982478,-74.471857)">
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-30"
+       d="m 742,206 h 80 l 20,40 -20,40 h -80 l -20,-40 z"
+       fill="#ffffff"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="all"
+       id="path31"
+       style="fill:#fbff62;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     text-node=""
+     id="g34"
+     style="fill:#000000;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"
+     transform="translate(-0.12982478,-74.471857)">
+    <g
+       cell-id="qAA5lH56HYY55fxUQBfS-30"
+       transform="translate(-0.5,-0.5)"
+       id="g33"
+       style="fill:#000000;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">
+      <switch
+         cell-id="qAA5lH56HYY55fxUQBfS-30"
+         id="switch32"
+         style="fill:#000000;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">
+        <foreignObject
+           cell-id="qAA5lH56HYY55fxUQBfS-30"
+           style="overflow: visible; text-align: left;"
+           pointer-events="none"
+           width="100%"
+           height="100%"
+           requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+          <xhtml:div
+             style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 246px; margin-left: 723px;">
+            <xhtml:div
+               style="box-sizing: border-box; font-size: 0; text-align: center; ">
+              <xhtml:div
+                 ani=""
+                 style="display: inline-block; font-size: 24px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2; pointer-events: all; word-break: break-word; white-space: normal; word-wrap: normal; ">
+                <xhtml:font
+                   style="font-size: 24px">Tool Control</xhtml:font>
+              </xhtml:div>
+            </xhtml:div>
+          </xhtml:div>
+        </foreignObject>
+        <svg
+           width="100%"
+           height="100%"
+           version="1.1"
+           id="svg32"
+           style="fill:#000000;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">
+          <defs
+             id="defs32">
+            <path
+               id="4JSLenGAubne.QM7"
+               d="m 743.3125,243.2 h 77.375 m -77.375,28.8 h 77.375" />
+          </defs>
+          <text
+             fill="#000000"
+             font-size="24px"
+             font-family="Helvetica, 'VP Default'"
+             font-weight="400"
+             id="text32"
+             x="37.242188"
+             y="0"
+             style="text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"><textPath
+               xlink:href="#4JSLenGAubne.QM7"
+               id="textPath32"><tspan
+                 xml:space="preserve"
+                 id="tspan32"
+                 style="text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">                         Tool    Control</tspan></textPath></text>
+        </svg>
+      </switch>
+    </g>
+  </g>
+  <g
+     shape-node=""
+     id="g24"
+     transform="translate(18.530175,-80.471857)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-16"
+       d="m 503.34,227 h 33.33 M 370,202 h 38.33 M 370,252 h 38.33"
+       fill="none"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="all"
+       id="path23"
+       style="stroke-width:4.0252;stroke-dasharray:none" />
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-16"
+       d="m 436.67,177 c 29.11,0.93 55.1,20.42 66.67,50 -11.57,29.58 -37.56,49.07 -66.67,50 H 395 c 17.86,-30.94 17.86,-69.06 0,-100 z"
+       fill="#ffffff"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="all"
+       id="path24"
+       style="fill:#ff7575;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     id="g26"
+     transform="translate(18.530175,-74.471857)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-17"
+       d="m 670.01,246 h 33.33 M 536.67,221 H 570 m -33.33,50 H 570"
+       fill="none"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="all"
+       id="path25"
+       style="stroke-width:4.0252;stroke-dasharray:none" />
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-17"
+       d="m 570,196 h 50.01 c 27.61,0 50,22.39 50,50 0,27.61 -22.39,50 -50,50 H 570 Z"
+       fill="#ffffff"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="all"
+       id="path26"
+       style="fill:#82bfff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     id="g31"
+     transform="translate(19.326209,-72.951868)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <circle
+       cell-id="qAA5lH56HYY55fxUQBfS-28"
+       cx="562.97998"
+       cy="269.98001"
+       fill="#ffffff"
+       stroke="#000000"
+       pointer-events="all"
+       id="ellipse30"
+       r="7.184"
+       style="stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <path
+     cell-id="qAA5lH56HYY55fxUQBfS-12"
+     d="m 424.35125,56.528143 -38.3658,-0.0704 c -5.74999,-0.01051 -8.95527,3.40373 -8.95527,10.0704 v 44.999997 c 0,6.66667 1.91667,10 5.75,10 h 5.75"
+     fill="none"
+     stroke="#000000"
+     stroke-miterlimit="10"
+     pointer-events="stroke"
+     id="path44"
+     sodipodi:nodetypes="cssssc"
+     style="stroke-width:4.0252;stroke-dasharray:none" />
+  <g
+     shape-node=""
+     id="g39"
+     transform="translate(-7.4698248,-30.471857)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-19"
+       d="M 270,301.5 168.86807,302 c -6.66659,0.033 -16.78495,1.77736 -16.78495,23.90605 0,22.12869 -6.4725,22.59395 -13.13917,22.59395 H 120"
+       fill="none"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="stroke"
+       id="path38"
+       sodipodi:nodetypes="cszsc"
+       style="stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     id="g40"
+     transform="translate(-7.4698248,-30.471857)"
+     style="stroke-width:4.0252;stroke-dasharray:none" />
+  <path
+     cell-id="qAA5lH56HYY55fxUQBfS-12"
+     d="m 424.35125,56.528143 265.93763,-0.570424 c 5.74998,-0.01233 8.8997,3.403962 8.95527,10.0704 l 0.79603,95.500021 c 0.0556,6.66644 -1.91667,10 -5.75,10 h -5.75"
+     fill="none"
+     stroke="#000000"
+     stroke-miterlimit="10"
+     pointer-events="stroke"
+     id="path45"
+     sodipodi:nodetypes="cssssc"
+     style="stroke-width:4.0252;stroke-dasharray:none" />
+  <rect
+     style="fill:none;fill-opacity:0.27;stroke:#ff3cff;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
+     id="rect1"
+     width="348.47574"
+     height="204.1698"
+     x="364.02399"
+     y="37.586563"
+     rx="15.118111"
+     ry="15.118112" />
+  <path
+     cell-id="qAA5lH56HYY55fxUQBfS-12"
+     d="m 362.53018,171.52814 c 4.38436,0 22.08979,0 26,0"
+     fill="none"
+     stroke="#000000"
+     stroke-miterlimit="10"
+     pointer-events="stroke"
+     id="path1"
+     style="stroke-width:4.0252;stroke-dasharray:none"
+     sodipodi:nodetypes="cc" />
+  <path
+     cell-id="qAA5lH56HYY55fxUQBfS-12"
+     d="m 362.53018,286.02814 c 4.38436,0 22.08979,0 26,0"
+     fill="none"
+     stroke="#000000"
+     stroke-miterlimit="10"
+     pointer-events="stroke"
+     id="path2"
+     style="stroke-width:4.0252;stroke-dasharray:none"
+     sodipodi:nodetypes="cc" />
+  <rect
+     style="fill:none;fill-opacity:0.27;stroke:#00ff00;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
+     id="rect19"
+     width="348.47574"
+     height="244.40961"
+     x="1.5175762"
+     y="1.5126235"
+     rx="15.118111"
+     ry="15.118112" />
+  <rect
+     style="fill:none;fill-opacity:0.27;stroke:#ff0000;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
+     id="rect20"
+     width="348.47574"
+     height="158.7153"
+     x="1.5175762"
+     y="251.52164"
+     rx="15.118111"
+     ry="15.118112" />
+  <text
+     xml:space="preserve"
+     style="font-size:37.3333px;line-height:1;font-family:'Franklin Gothic Heavy';-inkscape-font-specification:'Franklin Gothic Heavy, ';fill:#00ff00;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
+     x="240.19987"
+     y="55.552013"
+     id="text20"><tspan
+       sodipodi:role="line"
+       id="tspan20"
+       x="240.19987"
+       y="55.552013">Start</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-size:37.3333px;line-height:1;font-family:'Franklin Gothic Heavy';-inkscape-font-specification:'Franklin Gothic Heavy, ';fill:#ff0000;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
+     x="243.91862"
+     y="366.38705"
+     id="text21"><tspan
+       sodipodi:role="line"
+       id="tspan21"
+       x="243.91862"
+       y="366.38705">Stop</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-size:37.3333px;line-height:1;font-family:'Franklin Gothic Heavy';-inkscape-font-specification:'Franklin Gothic Heavy, ';fill:#ff3cff;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
+     x="509.38092"
+     y="98.158928"
+     id="text22"><tspan
+       sodipodi:role="line"
+       id="tspan22"
+       x="509.38092"
+       y="98.158928">SR-Latch</tspan></text>
+</svg>

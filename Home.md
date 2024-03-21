@@ -18,3 +18,7 @@ The circuit board can:
 * [Easily add an RFID card reader for authorization](RFID-Reader)
 * [Power itself off the connected tool's power supply](Power-Required)
 * [Communicate via WiFi, using the central Feather](Communications)
+
+More information needed for use:
+* [Required external, End User Controls](Controls)
+* [Basic Breakdown of Standard Use](Standard-Use)

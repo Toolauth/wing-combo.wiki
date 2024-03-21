@@ -27,13 +27,13 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      showgrid="false"
-     inkscape:zoom="1"
-     inkscape:cx="365.5"
-     inkscape:cy="187.5"
-     inkscape:window-width="1920"
-     inkscape:window-height="991"
-     inkscape:window-x="-9"
-     inkscape:window-y="-9"
+     inkscape:zoom="2"
+     inkscape:cx="317.25"
+     inkscape:cy="281.75"
+     inkscape:window-width="3840"
+     inkscape:window-height="2054"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg42"
      showguides="false" />
@@ -104,7 +104,7 @@
      sodipodi:nodetypes="cccccc" />
   <path
      cell-id="qAA5lH56HYY55fxUQBfS-19"
-     d="m 382.72047,333.87499 -22.82225,0.15313 c -6.66652,0.0447 -15.93011,3.99966 -15.90107,19.39824 0.0291,15.39859 -7.35638,19.10176 -14.02305,19.10176 h -18.94395"
+     d="m 391.40797,333.87499 -31.50975,0.15313 c -6.66659,0.0324 -15.93011,3.99966 -15.90107,19.39824 0.0291,15.39859 -7.35638,19.10176 -14.02305,19.10176 h -18.94395"
      fill="none"
      stroke="#000000"
      stroke-miterlimit="10"
@@ -157,71 +157,6 @@
          pointer-events="all"
          id="path47"
          style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:4.0252;stroke-dasharray:none;stroke-opacity:1" />
-    </g>
-    <g
-       shape-node=""
-       text-node=""
-       id="g7"
-       transform="translate(-7.4698248,-34.471857)"
-       style="fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">
-      <g
-         cell-id="qAA5lH56HYY55fxUQBfS-5"
-         transform="translate(-0.5,-0.5)"
-         id="g6"
-         style="fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">
-        <switch
-           cell-id="qAA5lH56HYY55fxUQBfS-5"
-           id="switch5"
-           style="fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">
-          <foreignObject
-             cell-id="qAA5lH56HYY55fxUQBfS-5"
-             style="overflow: visible; text-align: left;"
-             pointer-events="none"
-             width="100%"
-             height="100%"
-             requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-            <xhtml:div
-               style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 77px; height: 1px; padding-top: 396px; margin-left: 148px;">
-              <xhtml:div
-                 style="box-sizing: border-box; font-size: 0; text-align: center; ">
-                <xhtml:div
-                   ani=""
-                   style="display: inline-block; font-size: 18px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2000000000000002; pointer-events: all; word-break: break-word; white-space: normal; word-wrap: normal; ">
-                  <xhtml:font
-                     style="font-size: 18px">E-Stop</xhtml:font>
-                </xhtml:div>
-              </xhtml:div>
-            </xhtml:div>
-          </foreignObject>
-          <svg
-             width="100%"
-             height="100%"
-             version="1.1"
-             id="svg5"
-             style="fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">
-            <defs
-               id="defs5">
-              <path
-                 id="gJSLenGAubne.QM3"
-                 d="m 158.97501,404.89994 h 55.0375" />
-            </defs>
-            <text
-               fill="#000000"
-               font-size="18px"
-               font-family="Helvetica, 'VP Default'"
-               font-weight="400"
-               id="text5"
-               style="fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"><textPath
-                 xlink:href="#gJSLenGAubne.QM3"
-                 startOffset="50%"
-                 text-anchor="middle"
-                 id="textPath5"><tspan
-                   xml:space="preserve"
-                   id="tspan5"
-                   style="fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">E-Stop</tspan></textPath></text>
-          </svg>
-        </switch>
-      </g>
     </g>
   </g>
   <g
@@ -290,18 +225,6 @@
                  id="QJSLenGAubne.QM4"
                  d="M 30.475,79.099951 H 90.512503 M 30.475,100.69995 h 60.037503" />
             </defs>
-            <text
-               fill="#000000"
-               font-size="18px"
-               font-family="Helvetica, 'VP Default'"
-               font-weight="400"
-               id="text8"
-               style="stroke-width:4.0252;stroke-dasharray:none"><textPath
-                 xlink:href="#QJSLenGAubne.QM4"
-                 id="textPath8"><tspan
-                   xml:space="preserve"
-                   id="tspan8"
-                   style="stroke-width:4.0252;stroke-dasharray:none"> Green  Button</tspan></textPath></text>
           </svg>
         </switch>
       </g>
@@ -421,7 +344,7 @@
      sodipodi:nodetypes="cssc" />
   <path
      cell-id="qAA5lH56HYY55fxUQBfS-12"
-     d="m 555.20018,196.52814 -11.23774,-0.001 c -3.83334,-4e-4 -5.74475,3.33333 -5.75,10 l -0.0704,89.34786 c -0.005,6.66666 -1.91667,10 -5.75,10 h -59.86186"
+     d="m 555.20018,196.52814 -11.23774,-0.001 c -3.83334,-4e-4 -5.74475,3.33333 -5.75,10 l -0.0704,89.34786 c -0.005,6.66666 -1.91667,10 -5.75,10 l -79.86186,0"
      fill="none"
      stroke="#000000"
      stroke-miterlimit="10"
@@ -462,6 +385,15 @@
        pointer-events="all"
        id="path22"
        style="fill:#82bfff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-10"
+       d="m 288.8993,235.31349 h 30 c 16.57,0 30,17.82437 30,39.81617 0,21.9918 -13.43,39.81617 -30,39.81617 h -30 z"
+       fill="#ffffff"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="all"
+       id="path2"
+       style="fill:#82bfff;fill-opacity:1;stroke-width:4.63721;stroke-dasharray:none" />
   </g>
   <g
      shape-node=""
@@ -475,7 +407,7 @@
      style="stroke-width:4.0252;stroke-dasharray:none">
     <path
        cell-id="qAA5lH56HYY55fxUQBfS-20"
-       d="m 382,328.34685 -184.98577,-0.0991 c -6.66667,-0.004 -9.99466,3.33333 -10,10 L 187,356"
+       d="m 402,328.34685 -204.98577,-0.0991 c -6.66667,-0.003 -9.99466,3.33333 -10,10 L 187,356"
        fill="none"
        stroke="#000000"
        stroke-miterlimit="10"
@@ -483,41 +415,6 @@
        id="path28"
        sodipodi:nodetypes="cssc"
        style="stroke-width:4.0252;stroke-dasharray:none" />
-  </g>
-  <g
-     shape-node=""
-     id="g30"
-     transform="translate(102.53018,-22.471857)"
-     style="stroke-width:4.0252;stroke-dasharray:none">
-    <path
-       cell-id="qAA5lH56HYY55fxUQBfS-18"
-       d="m 350,328.34686 h 20 M 270,301.5 h 23 m -23,26.84685 h 23"
-       fill="none"
-       stroke="#000000"
-       stroke-miterlimit="10"
-       pointer-events="all"
-       id="path29"
-       style="stroke-width:4.0252;stroke-dasharray:none"
-       sodipodi:nodetypes="cccccc" />
-    <path
-       cell-id="qAA5lH56HYY55fxUQBfS-18"
-       d="m 310,286.32827 c 17.47,0.78435 33.06,17.15759 40,42.01859 -6.94,24.86099 -22.53,41.23424 -40,42.01858 h -25 c 10.72,-25.9955 10.72,-58.04167 0,-84.03717 z"
-       fill="#ffffff"
-       stroke="#000000"
-       stroke-miterlimit="10"
-       pointer-events="all"
-       id="path30"
-       style="fill:#ff7575;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
-    <path
-       cell-id="qAA5lH56HYY55fxUQBfS-18"
-       d="m 350,328.34686 h 20 M 270,301.5 h 20.38059 M 270,356.34685 h 20.38059"
-       fill="none"
-       stroke="#000000"
-       stroke-miterlimit="10"
-       pointer-events="all"
-       id="path56"
-       style="stroke-width:4.0252;stroke-dasharray:none"
-       sodipodi:nodetypes="cccccc" />
   </g>
   <g
      shape-node=""
@@ -605,22 +502,6 @@
        id="path26"
        style="fill:#82bfff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
   </g>
-  <g
-     shape-node=""
-     id="g31"
-     transform="translate(-179.2658,9.048132)"
-     style="stroke-width:4.0252;stroke-dasharray:none">
-    <circle
-       cell-id="qAA5lH56HYY55fxUQBfS-28"
-       cx="558.97998"
-       cy="269.98001"
-       fill="#ffffff"
-       stroke="#000000"
-       pointer-events="all"
-       id="ellipse30"
-       r="7.184"
-       style="stroke-width:4.0252;stroke-dasharray:none" />
-  </g>
   <path
      cell-id="qAA5lH56HYY55fxUQBfS-12"
      d="m 424.35125,56.528143 -38.3658,-0.0704 c -5.74999,-0.01051 -8.95527,3.40373 -8.95527,10.0704 v 44.999997 c 0,6.66667 1.91667,10 5.75,10 h 5.75"
@@ -675,7 +556,7 @@
      ry="15.118112" />
   <text
      xml:space="preserve"
-     style="font-size:37.3333px;line-height:1;font-family:'Franklin Gothic Heavy';-inkscape-font-specification:'Franklin Gothic Heavy, ';fill:#00ff00;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
+     style="font-size:37.3333px;line-height:1;font-family:'Courier New';-inkscape-font-specification:'Courier New, Bold';fill:#00ff00;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1;font-weight:bold;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
      x="33.470673"
      y="59.965"
      id="text20"><tspan
@@ -685,7 +566,7 @@
        y="59.965">Start</tspan></text>
   <text
      xml:space="preserve"
-     style="font-size:37.3333px;line-height:1;font-family:'Franklin Gothic Heavy';-inkscape-font-specification:'Franklin Gothic Heavy, ';fill:#ff0000;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
+     style="font-size:37.3333px;line-height:1;font-family:'Courier New';-inkscape-font-specification:'Courier New, Bold';fill:#ff0000;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1;font-weight:bold;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
      x="403.91864"
      y="390.38705"
      id="text21"><tspan
@@ -695,14 +576,14 @@
        y="390.38705">Stop</tspan></text>
   <text
      xml:space="preserve"
-     style="font-size:37.3333px;line-height:1;font-family:'Franklin Gothic Heavy';-inkscape-font-specification:'Franklin Gothic Heavy, ';fill:#ff3cff;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
-     x="509.38092"
-     y="98.158928"
+     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:37.3333px;line-height:1;font-family:'Courier New';-inkscape-font-specification:'Courier New, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ff3cff;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
+     x="503.61078"
+     y="93.950737"
      id="text22"><tspan
        sodipodi:role="line"
        id="tspan22"
-       x="509.38092"
-       y="98.158928">SR-Latch</tspan></text>
+       x="503.61078"
+       y="93.950737">SR-Latch</tspan></text>
   <g
      shape-node=""
      id="g29"
@@ -737,22 +618,6 @@
   </g>
   <g
      shape-node=""
-     id="g36"
-     transform="translate(-179.26581,35.894987)"
-     style="stroke-width:4.0252;stroke-dasharray:none">
-    <circle
-       cell-id="qAA5lH56HYY55fxUQBfS-28"
-       cx="562.97998"
-       cy="269.98001"
-       fill="#ffffff"
-       stroke="#000000"
-       pointer-events="all"
-       id="circle35"
-       r="7.184"
-       style="stroke-width:4.0252;stroke-dasharray:none" />
-  </g>
-  <g
-     shape-node=""
      id="g16"
      transform="matrix(0.82396128,0,0,1,13.74284,-30.471857)"
      style="fill:#392c2c;fill-opacity:1;stroke-width:4.43439;stroke-dasharray:none">
@@ -773,7 +638,7 @@
   <g
      shape-node=""
      id="g56"
-     transform="translate(-179.2658,63.894982)"
+     transform="translate(-229.12128,101.62003)"
      style="stroke-width:4.0252;stroke-dasharray:none">
     <circle
        cell-id="qAA5lH56HYY55fxUQBfS-28"
@@ -788,7 +653,7 @@
   </g>
   <text
      xml:space="preserve"
-     style="font-size:24px;line-height:1;font-family:'Franklin Gothic Heavy';-inkscape-font-specification:'Franklin Gothic Heavy, ';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.3333px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
      x="63.756561"
      y="131.52618"
      id="text66"><tspan
@@ -796,12 +661,12 @@
        id="tspan65"
        x="63.756561"
        y="131.52618"
-       style="font-size:24px;text-align:center;text-anchor:middle;fill:#ffffff;fill-opacity:1">ESP32</tspan><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:21.3333px;font-family:Arial;-inkscape-font-specification:'Arial, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#ffffff;fill-opacity:1">ESP32</tspan><tspan
        sodipodi:role="line"
        x="63.756561"
-       y="155.52618"
+       y="152.85948"
        id="tspan66"
-       style="font-size:24px;text-align:center;text-anchor:middle;fill:#ffffff;fill-opacity:1">Enabled</tspan></text>
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:21.3333px;font-family:Arial;-inkscape-font-specification:'Arial, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#ffffff;fill-opacity:1">S1-Set</tspan></text>
   <g
      shape-node=""
      id="g66"
@@ -809,7 +674,7 @@
      style="stroke-width:4.0252;stroke-dasharray:none">
     <path
        cell-id="qAA5lH56HYY55fxUQBfS-20"
-       d="m 496.00001,327.5 -298.98578,-0.0478 c -6.66667,-0.001 -10.00634,3.33334 -10,10 L 187.06233,388"
+       d="m 516.00098,327.4375 -318.98675,0.0147 c -6.66667,3.1e-4 -10.00634,3.33334 -10,10 L 187.06233,388"
        fill="none"
        stroke="#000000"
        stroke-miterlimit="10"
@@ -837,69 +702,6 @@
          r="39.5"
          style="fill:#ff2426;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
     </g>
-    <g
-       shape-node=""
-       text-node=""
-       id="g4"
-       transform="translate(-15.487401,-44.487401)"
-       style="stroke-width:4.0252;stroke-dasharray:none">
-      <g
-         cell-id="qAA5lH56HYY55fxUQBfS-4"
-         transform="translate(-0.5,-0.5)"
-         id="g3"
-         style="stroke-width:4.0252;stroke-dasharray:none">
-        <switch
-           cell-id="qAA5lH56HYY55fxUQBfS-4"
-           id="switch3"
-           style="stroke-width:4.0252;stroke-dasharray:none">
-          <foreignObject
-             cell-id="qAA5lH56HYY55fxUQBfS-4"
-             style="overflow: visible; text-align: left;"
-             pointer-events="none"
-             width="100%"
-             height="100%"
-             requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-            <xhtml:div
-               style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 77px; height: 1px; padding-top: 311px; margin-left: 22px;">
-              <xhtml:div
-                 style="box-sizing: border-box; font-size: 0; text-align: center; ">
-                <xhtml:div
-                   ani=""
-                   style="display: inline-block; font-size: 18px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2000000000000002; pointer-events: all; word-break: break-word; white-space: normal; word-wrap: normal; ">
-                  <xhtml:font
-                     style="font-size: 18px">   Red       Button</xhtml:font>
-                </xhtml:div>
-              </xhtml:div>
-            </xhtml:div>
-          </foreignObject>
-          <svg
-             width="100%"
-             height="100%"
-             version="1.1"
-             id="svg3"
-             style="stroke-width:4.0252;stroke-dasharray:none">
-            <defs
-               id="defs3">
-              <path
-                 id="_xSLenGAubne.QM2"
-                 d="m 23.975,309.09995 h 73.037499 m -73.037499,21.6 h 73.037499" />
-            </defs>
-            <text
-               fill="#000000"
-               font-size="18px"
-               font-family="Helvetica, 'VP Default'"
-               font-weight="400"
-               id="text3"
-               style="stroke-width:4.0252;stroke-dasharray:none"><textPath
-                 xlink:href="#_xSLenGAubne.QM2"
-                 id="textPath3"><tspan
-                   xml:space="preserve"
-                   id="tspan3"
-                   style="stroke-width:4.0252;stroke-dasharray:none">   Red       Button</tspan></textPath></text>
-          </svg>
-        </switch>
-      </g>
-    </g>
   </g>
   <g
      shape-node=""
@@ -922,7 +724,7 @@
   </g>
   <text
      xml:space="preserve"
-     style="font-size:24px;line-height:1;font-family:'Franklin Gothic Heavy';-inkscape-font-specification:'Franklin Gothic Heavy, ';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.3333px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
      x="63.756561"
      y="357.52618"
      id="text63"><tspan
@@ -930,10 +732,100 @@
        id="tspan63"
        x="63.756561"
        y="357.52618"
-       style="font-size:24px;text-align:center;text-anchor:middle;fill:#ffffff;fill-opacity:1">ESP32</tspan><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:21.3333px;font-family:Arial;-inkscape-font-specification:'Arial, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#ffffff;fill-opacity:1">ESP32</tspan><tspan
        sodipodi:role="line"
        x="63.756561"
-       y="381.52618"
+       y="378.8595"
        id="tspan64"
-       style="font-size:24px;text-align:center;text-anchor:middle;fill:#ffffff;fill-opacity:1">Timeout</tspan></text>
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:21.3333px;font-family:Arial;-inkscape-font-specification:'Arial, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#ffffff;fill-opacity:1">S1-Reset</tspan></text>
+  <g
+     shape-node=""
+     id="g31"
+     transform="translate(-495.46951,53.535532)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <circle
+       cell-id="qAA5lH56HYY55fxUQBfS-28"
+       cx="558.97998"
+       cy="269.98001"
+       fill="#ffffff"
+       stroke="#000000"
+       pointer-events="all"
+       id="ellipse30"
+       r="7.184"
+       style="stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     id="g36"
+     transform="translate(-384.84394,48.666512)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <circle
+       cell-id="qAA5lH56HYY55fxUQBfS-28"
+       cx="562.97998"
+       cy="269.98001"
+       fill="#ffffff"
+       stroke="#000000"
+       pointer-events="all"
+       id="circle35"
+       r="7.184"
+       style="stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-size:13.3333px;font-family:'MV Boli';-inkscape-font-specification:'MV Boli, Normal';fill:#ff0000;fill-opacity:1;stroke-width:0.2;stroke-linecap:round"
+     x="12.098389"
+     y="271.48288"
+     id="text2"><tspan
+       sodipodi:role="line"
+       id="tspan2"
+       x="12.098389"
+       y="271.48288">*All stop-control items are NORMALLY-ON type switches</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.66666667px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
+     x="219.2459"
+     y="60.491688"
+     id="text6"><tspan
+       sodipodi:role="line"
+       x="219.2459"
+       y="60.491688"
+       id="tspan6"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Arial;-inkscape-font-specification:'Arial, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;font-size:18.66666667px">Green</tspan><tspan
+       sodipodi:role="line"
+       x="219.2459"
+       y="81.824989"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Arial;-inkscape-font-specification:'Arial, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;font-size:18.66666667px"
+       id="tspan7">Button</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18.6667px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
+     x="178.08134"
+     y="362.38034"
+     id="text9"><tspan
+       sodipodi:role="line"
+       x="178.08134"
+       y="362.38034"
+       id="tspan8"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:18.6667px;font-family:Arial;-inkscape-font-specification:'Arial, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1">Red</tspan><tspan
+       sodipodi:role="line"
+       x="178.08134"
+       y="381.04703"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:18.6667px;font-family:Arial;-inkscape-font-specification:'Arial, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1"
+       id="tspan9">Button</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.3333px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
+     x="283.04059"
+     y="359.89273"
+     id="text12"><tspan
+       sodipodi:role="line"
+       x="283.04059"
+       y="359.89273"
+       id="tspan12"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:21.3333px;font-family:Arial;-inkscape-font-specification:'Arial, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#ffffff;fill-opacity:1">!E</tspan><tspan
+       sodipodi:role="line"
+       x="283.04059"
+       y="381.22604"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:21.3333px;font-family:Arial;-inkscape-font-specification:'Arial, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;fill:#ffffff;fill-opacity:1"
+       id="tspan13">Stop</tspan></text>
 </svg>

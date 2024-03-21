@@ -27,9 +27,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      showgrid="false"
-     inkscape:zoom="0.93207247"
-     inkscape:cx="304.1609"
-     inkscape:cy="259.10002"
+     inkscape:zoom="1.3181495"
+     inkscape:cx="399.42358"
+     inkscape:cy="170.31452"
      inkscape:window-width="1920"
      inkscape:window-height="991"
      inkscape:window-x="-9"
@@ -218,181 +218,174 @@
     </g>
   </g>
   <g
-     shape-node=""
-     id="g8"
-     style="fill:#84ff75;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"
-     transform="translate(-7.4698248,-30.471857)">
-    <circle
-       cell-id="qAA5lH56HYY55fxUQBfS-6"
-       cx="60.5"
-       cy="81.5"
-       fill="#ffffff"
-       stroke="#000000"
-       pointer-events="all"
-       id="ellipse7"
-       r="39.5"
-       style="fill:#84ff75;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
-  </g>
-  <g
-     shape-node=""
-     text-node=""
-     id="g10"
-     transform="translate(-7.4698248,-30.471857)"
-     style="stroke-width:4.0252;stroke-dasharray:none">
+     id="g25"
+     transform="translate(166.47093,12.5)">
     <g
-       cell-id="qAA5lH56HYY55fxUQBfS-6"
-       transform="translate(-0.5,-0.5)"
-       id="g9"
-       style="stroke-width:4.0252;stroke-dasharray:none">
-      <switch
+       shape-node=""
+       id="g8"
+       style="fill:#84ff75;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"
+       transform="translate(-7.4698248,-30.471857)">
+      <circle
          cell-id="qAA5lH56HYY55fxUQBfS-6"
-         id="switch8"
-         style="stroke-width:4.0252;stroke-dasharray:none">
-        <foreignObject
-           cell-id="qAA5lH56HYY55fxUQBfS-6"
-           style="overflow: visible; text-align: left;"
-           pointer-events="none"
-           width="100%"
-           height="100%"
-           requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-          <xhtml:div
-             style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 77px; height: 1px; padding-top: 81px; margin-left: 22px;">
-            <xhtml:div
-               style="box-sizing: border-box; font-size: 0; text-align: center; ">
-              <xhtml:div
-                 ani=""
-                 style="display: inline-block; font-size: 18px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2000000000000002; pointer-events: all; word-break: break-word; white-space: normal; word-wrap: normal; ">
-                <xhtml:font
-                   style="font-size: 18px"> Green  Button</xhtml:font>
-              </xhtml:div>
-            </xhtml:div>
-          </xhtml:div>
-        </foreignObject>
-        <svg
-           width="100%"
-           height="100%"
-           version="1.1"
-           id="svg8"
-           style="stroke-width:4.0252;stroke-dasharray:none">
-          <defs
-             id="defs8">
-            <path
-               id="QJSLenGAubne.QM4"
-               d="M 30.475,79.099951 H 90.512503 M 30.475,100.69995 h 60.037503" />
-          </defs>
-          <text
-             fill="#000000"
-             font-size="18px"
-             font-family="Helvetica, 'VP Default'"
-             font-weight="400"
-             id="text8"
-             style="stroke-width:4.0252;stroke-dasharray:none"><textPath
-               xlink:href="#QJSLenGAubne.QM4"
-               id="textPath8"><tspan
-                 xml:space="preserve"
-                 id="tspan8"
-                 style="stroke-width:4.0252;stroke-dasharray:none"> Green  Button</tspan></textPath></text>
-        </svg>
-      </switch>
+         cx="60.5"
+         cy="81.5"
+         fill="#ffffff"
+         stroke="#000000"
+         pointer-events="all"
+         id="ellipse7"
+         r="39.5"
+         style="fill:#84ff75;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
     </g>
-  </g>
-  <g
-     shape-node=""
-     id="g11"
-     style="fill:#d5dada;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"
-     transform="translate(-7.4698248,-30.471857)">
-    <path
-       cell-id="qAA5lH56HYY55fxUQBfS-7"
-       d="m 127,271 20,-60 h 100 l -20,60 z"
-       fill="#ffffff"
-       stroke="#000000"
-       stroke-miterlimit="10"
-       pointer-events="all"
-       id="path10"
-       style="fill:#d5dada;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
-  </g>
-  <g
-     shape-node=""
-     text-node=""
-     id="g13"
-     transform="translate(-7.4698248,-30.471857)"
-     style="stroke-width:4.0252;stroke-dasharray:none">
     <g
-       cell-id="qAA5lH56HYY55fxUQBfS-7"
-       transform="translate(-0.5,-0.5)"
-       id="g12"
+       shape-node=""
+       text-node=""
+       id="g10"
+       transform="translate(-7.4698248,-30.471857)"
        style="stroke-width:4.0252;stroke-dasharray:none">
-      <switch
-         cell-id="qAA5lH56HYY55fxUQBfS-7"
-         id="switch11"
+      <g
+         cell-id="qAA5lH56HYY55fxUQBfS-6"
+         transform="translate(-0.5,-0.5)"
+         id="g9"
          style="stroke-width:4.0252;stroke-dasharray:none">
-        <foreignObject
-           cell-id="qAA5lH56HYY55fxUQBfS-7"
-           style="overflow: visible; text-align: left;"
-           pointer-events="none"
-           width="100%"
-           height="100%"
-           requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-          <xhtml:div
-             style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 241px; margin-left: 128px;">
+        <switch
+           cell-id="qAA5lH56HYY55fxUQBfS-6"
+           id="switch8"
+           style="stroke-width:4.0252;stroke-dasharray:none">
+          <foreignObject
+             cell-id="qAA5lH56HYY55fxUQBfS-6"
+             style="overflow: visible; text-align: left;"
+             pointer-events="none"
+             width="100%"
+             height="100%"
+             requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
             <xhtml:div
-               style="box-sizing: border-box; font-size: 0; text-align: center; ">
+               style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 77px; height: 1px; padding-top: 81px; margin-left: 22px;">
               <xhtml:div
-                 ani=""
-                 style="display: inline-block; font-size: 18px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2000000000000002; pointer-events: all; word-break: break-word; white-space: normal; word-wrap: normal; ">
-                <xhtml:font
-                   style="font-size: 18px">      Bypass       Key</xhtml:font>
+                 style="box-sizing: border-box; font-size: 0; text-align: center; ">
+                <xhtml:div
+                   ani=""
+                   style="display: inline-block; font-size: 18px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2000000000000002; pointer-events: all; word-break: break-word; white-space: normal; word-wrap: normal; ">
+                  <xhtml:font
+                     style="font-size: 18px"> Green  Button</xhtml:font>
+                </xhtml:div>
               </xhtml:div>
             </xhtml:div>
-          </xhtml:div>
-        </foreignObject>
-        <svg
-           width="100%"
-           height="100%"
-           version="1.1"
-           id="svg11"
-           style="stroke-width:4.0252;stroke-dasharray:none">
-          <defs
-             id="defs11">
-            <path
-               id="wJSLenGAubne.QM5"
-               d="m 129.97501,239.09995 h 114.05 m -114.05,21.6 h 114.05" />
-          </defs>
-          <text
-             fill="#000000"
-             font-size="18px"
-             font-family="Helvetica, 'VP Default'"
-             font-weight="400"
-             id="text11"
-             style="stroke-width:4.0252;stroke-dasharray:none"><textPath
-               xlink:href="#wJSLenGAubne.QM5"
-               id="textPath11"><tspan
-                 xml:space="preserve"
-                 id="tspan11"
-                 style="stroke-width:4.0252;stroke-dasharray:none">      Bypass            Key</tspan></textPath></text>
-        </svg>
-      </switch>
+          </foreignObject>
+          <svg
+             width="100%"
+             height="100%"
+             version="1.1"
+             id="svg8"
+             style="stroke-width:4.0252;stroke-dasharray:none">
+            <defs
+               id="defs8">
+              <path
+                 id="QJSLenGAubne.QM4"
+                 d="M 30.475,79.099951 H 90.512503 M 30.475,100.69995 h 60.037503" />
+            </defs>
+            <text
+               fill="#000000"
+               font-size="18px"
+               font-family="Helvetica, 'VP Default'"
+               font-weight="400"
+               id="text8"
+               style="stroke-width:4.0252;stroke-dasharray:none"><textPath
+                 xlink:href="#QJSLenGAubne.QM4"
+                 id="textPath8"><tspan
+                   xml:space="preserve"
+                   id="tspan8"
+                   style="stroke-width:4.0252;stroke-dasharray:none"> Green  Button</tspan></textPath></text>
+          </svg>
+        </switch>
+      </g>
     </g>
   </g>
   <g
-     shape-node=""
-     id="g14"
-     transform="translate(-7.4698248,-30.471857)"
-     style="stroke-width:4.0252;stroke-dasharray:none">
-    <path
-       cell-id="qAA5lH56HYY55fxUQBfS-15"
-       d="m 270,217 h -5.75 q -5.75,0 -5.75,10 v 7 q 0,7 -10,7 H 237"
-       fill="none"
-       stroke="#000000"
-       stroke-miterlimit="10"
-       pointer-events="stroke"
-       id="path13"
-       style="stroke-width:4.0252;stroke-dasharray:none" />
+     id="g23"
+     transform="translate(-116)">
+    <g
+       shape-node=""
+       id="g11"
+       style="fill:#d5dada;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"
+       transform="translate(-7.4698248,-30.471857)">
+      <path
+         cell-id="qAA5lH56HYY55fxUQBfS-7"
+         d="m 127,271 20,-60 h 100 l -20,60 z"
+         fill="#ffffff"
+         stroke="#000000"
+         stroke-miterlimit="10"
+         pointer-events="all"
+         id="path10"
+         style="fill:#d5dada;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
+    </g>
+    <g
+       shape-node=""
+       text-node=""
+       id="g13"
+       transform="translate(-7.4698248,-30.471857)"
+       style="stroke-width:4.0252;stroke-dasharray:none">
+      <g
+         cell-id="qAA5lH56HYY55fxUQBfS-7"
+         transform="translate(-0.5,-0.5)"
+         id="g12"
+         style="stroke-width:4.0252;stroke-dasharray:none">
+        <switch
+           cell-id="qAA5lH56HYY55fxUQBfS-7"
+           id="switch11"
+           style="stroke-width:4.0252;stroke-dasharray:none">
+          <foreignObject
+             cell-id="qAA5lH56HYY55fxUQBfS-7"
+             style="overflow: visible; text-align: left;"
+             pointer-events="none"
+             width="100%"
+             height="100%"
+             requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+            <xhtml:div
+               style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 241px; margin-left: 128px;">
+              <xhtml:div
+                 style="box-sizing: border-box; font-size: 0; text-align: center; ">
+                <xhtml:div
+                   ani=""
+                   style="display: inline-block; font-size: 18px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2000000000000002; pointer-events: all; word-break: break-word; white-space: normal; word-wrap: normal; ">
+                  <xhtml:font
+                     style="font-size: 18px">      Bypass       Key</xhtml:font>
+                </xhtml:div>
+              </xhtml:div>
+            </xhtml:div>
+          </foreignObject>
+          <svg
+             width="100%"
+             height="100%"
+             version="1.1"
+             id="svg11"
+             style="stroke-width:4.0252;stroke-dasharray:none">
+            <defs
+               id="defs11">
+              <path
+                 id="wJSLenGAubne.QM5"
+                 d="m 129.97501,239.09995 h 114.05 m -114.05,21.6 h 114.05" />
+            </defs>
+            <text
+               fill="#000000"
+               font-size="18px"
+               font-family="Helvetica, 'VP Default'"
+               font-weight="400"
+               id="text11"
+               style="stroke-width:4.0252;stroke-dasharray:none"><textPath
+                 xlink:href="#wJSLenGAubne.QM5"
+                 id="textPath11"><tspan
+                   xml:space="preserve"
+                   id="tspan11"
+                   style="stroke-width:4.0252;stroke-dasharray:none">      Bypass            Key</tspan></textPath></text>
+          </svg>
+        </switch>
+      </g>
+    </g>
   </g>
   <g
      shape-node=""
      id="g15"
-     transform="translate(-7.4698248,-30.471857)"
+     transform="translate(-119.36912,-34.254662)"
      style="stroke-width:4.0252;stroke-dasharray:none">
     <path
        cell-id="qAA5lH56HYY55fxUQBfS-8"
@@ -495,13 +488,14 @@
   </g>
   <path
      cell-id="qAA5lH56HYY55fxUQBfS-12"
-     d="m 239.53018,91.528143 h 5.75 q 5.75,0 5.75,9.999997 v 45 q 0,10 5.75,10 h 5.75"
+     d="m 219.50111,103.02814 -2e-5,24.7172 c 0,6.66667 5.1883,10 15.56489,10 h 15.56489"
      fill="none"
      stroke="#000000"
      stroke-miterlimit="10"
      pointer-events="stroke"
      id="path18"
-     style="stroke-width:4.0252;stroke-dasharray:none" />
+     style="stroke-width:4.0252;stroke-dasharray:none"
+     sodipodi:nodetypes="cssc" />
   <path
      cell-id="qAA5lH56HYY55fxUQBfS-12"
      d="m 555.20018,196.52814 -11.23774,-0.001 c -3.83334,-4e-4 -5.74325,3.33333 -5.75,10 l -0.0704,69.501 c -0.007,6.66666 -1.91667,10 -5.75,10 H 388.53018"
@@ -514,38 +508,24 @@
      style="stroke-width:4.0252;stroke-dasharray:none" />
   <g
      shape-node=""
-     id="g20"
-     transform="translate(-7.4698248,-30.471857)"
-     style="stroke-width:4.0252;stroke-dasharray:none">
-    <path
-       cell-id="qAA5lH56HYY55fxUQBfS-13"
-       d="m 147,107 h -13.5 q -10,0 -10,-10 v -8 q 0,-8 -10,-8 H 100"
-       fill="none"
-       stroke="#000000"
-       stroke-miterlimit="10"
-       pointer-events="stroke"
-       id="path19"
-       style="stroke-width:4.0252;stroke-dasharray:none" />
-  </g>
-  <g
-     shape-node=""
      id="g21"
-     transform="translate(-7.4698248,-30.471857)"
+     transform="matrix(1,0,0,-1,-7.9698258,301.52814)"
      style="stroke-width:4.0252;stroke-dasharray:none">
     <path
        cell-id="qAA5lH56HYY55fxUQBfS-14"
-       d="m 147,137 h -6.6 q -6.6,0 -6.6,10 v 9.5 q 0,9.5 -6.4,9.5 H 121"
+       d="m 158.60071,148.7828 h -6.6 c -4.4,0 -12.23683,-0.72919 -12.23683,8.89078 0,9.61997 -8.09721,8.32642 -12.36388,8.32642 H 121"
        fill="none"
        stroke="#000000"
        stroke-miterlimit="10"
        pointer-events="stroke"
        id="path20"
-       style="stroke-width:4.0252;stroke-dasharray:none" />
+       style="stroke-width:4.0252;stroke-dasharray:none"
+       sodipodi:nodetypes="cszsc" />
   </g>
   <g
      shape-node=""
      id="g22"
-     transform="translate(-7.4698248,-30.471857)"
+     transform="translate(103.63088,30.745338)"
      style="stroke-width:4.0252;stroke-dasharray:none">
     <path
        cell-id="qAA5lH56HYY55fxUQBfS-10"
@@ -615,7 +595,7 @@
      shape-node=""
      id="g32"
      style="fill:#fbff62;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"
-     transform="translate(-0.12982478,-74.471857)">
+     transform="translate(-0.12982476,-74.471857)">
     <path
        cell-id="qAA5lH56HYY55fxUQBfS-30"
        d="m 742,206 h 80 l 20,40 -20,40 h -80 l -20,-40 z"
@@ -631,64 +611,22 @@
      text-node=""
      id="g34"
      style="fill:#000000;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"
-     transform="translate(-0.12982478,-74.471857)">
+     transform="translate(-0.12982476,-74.471857)">
     <g
        cell-id="qAA5lH56HYY55fxUQBfS-30"
        transform="translate(-0.5,-0.5)"
        id="g33"
        style="fill:#000000;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">
-      <switch
-         cell-id="qAA5lH56HYY55fxUQBfS-30"
-         id="switch32"
-         style="fill:#000000;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">
-        <foreignObject
-           cell-id="qAA5lH56HYY55fxUQBfS-30"
-           style="overflow: visible; text-align: left;"
-           pointer-events="none"
-           width="100%"
-           height="100%"
-           requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-          <xhtml:div
-             style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 246px; margin-left: 723px;">
-            <xhtml:div
-               style="box-sizing: border-box; font-size: 0; text-align: center; ">
-              <xhtml:div
-                 ani=""
-                 style="display: inline-block; font-size: 24px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2; pointer-events: all; word-break: break-word; white-space: normal; word-wrap: normal; ">
-                <xhtml:font
-                   style="font-size: 24px">Tool Control</xhtml:font>
-              </xhtml:div>
-            </xhtml:div>
-          </xhtml:div>
-        </foreignObject>
-        <svg
-           width="100%"
-           height="100%"
-           version="1.1"
-           id="svg32"
-           style="fill:#000000;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">
-          <defs
-             id="defs32">
-            <path
-               id="4JSLenGAubne.QM7"
-               d="m 743.3125,243.2 h 77.375 m -77.375,28.8 h 77.375" />
-          </defs>
-          <text
-             fill="#000000"
-             font-size="24px"
-             font-family="Helvetica, 'VP Default'"
-             font-weight="400"
-             id="text32"
-             x="37.242188"
-             y="0"
-             style="text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"><textPath
-               xlink:href="#4JSLenGAubne.QM7"
-               id="textPath32"><tspan
-                 xml:space="preserve"
-                 id="tspan32"
-                 style="text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">                         Tool    Control</tspan></textPath></text>
-        </svg>
-      </switch>
+      <text
+         xml:space="preserve"
+         style="font-size:37.3333px;line-height:1;font-family:'Franklin Gothic Heavy';-inkscape-font-specification:'Franklin Gothic Heavy, ';fill:#000000;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
+         x="747.74615"
+         y="258.75"
+         id="text35"><tspan
+           sodipodi:role="line"
+           id="tspan35"
+           x="747.74615"
+           y="258.75">Tool</tspan></text>
     </g>
   </g>
   <g
@@ -742,7 +680,7 @@
   <g
      shape-node=""
      id="g31"
-     transform="translate(19.326209,-72.951868)"
+     transform="translate(-289.26581,1.0481319)"
      style="stroke-width:4.0252;stroke-dasharray:none">
     <circle
        cell-id="qAA5lH56HYY55fxUQBfS-28"
@@ -807,16 +745,6 @@
      ry="15.118112" />
   <path
      cell-id="qAA5lH56HYY55fxUQBfS-12"
-     d="m 362.53018,171.52814 c 4.38436,0 22.08979,0 26,0"
-     fill="none"
-     stroke="#000000"
-     stroke-miterlimit="10"
-     pointer-events="stroke"
-     id="path1"
-     style="stroke-width:4.0252;stroke-dasharray:none"
-     sodipodi:nodetypes="cc" />
-  <path
-     cell-id="qAA5lH56HYY55fxUQBfS-12"
      d="m 362.53018,286.02814 c 4.38436,0 22.08979,0 26,0"
      fill="none"
      stroke="#000000"
@@ -837,31 +765,31 @@
   <rect
      style="fill:none;fill-opacity:0.27;stroke:#ff0000;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
      id="rect20"
-     width="348.47574"
+     width="384.9407"
      height="158.7153"
-     x="1.5175762"
+     x="1.5159448"
      y="251.52164"
-     rx="15.118111"
+     rx="15.11811"
      ry="15.118112" />
   <text
      xml:space="preserve"
      style="font-size:37.3333px;line-height:1;font-family:'Franklin Gothic Heavy';-inkscape-font-specification:'Franklin Gothic Heavy, ';fill:#00ff00;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
-     x="240.19987"
-     y="55.552013"
+     x="33.470673"
+     y="59.965"
      id="text20"><tspan
        sodipodi:role="line"
        id="tspan20"
-       x="240.19987"
-       y="55.552013">Start</tspan></text>
+       x="33.470673"
+       y="59.965">Start</tspan></text>
   <text
      xml:space="preserve"
      style="font-size:37.3333px;line-height:1;font-family:'Franklin Gothic Heavy';-inkscape-font-specification:'Franklin Gothic Heavy, ';fill:#ff0000;fill-opacity:1;stroke:none;stroke-width:4.0252;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:12.0756, 12.0756;stroke-dashoffset:0;stroke-opacity:1"
-     x="243.91862"
+     x="267.91864"
      y="366.38705"
      id="text21"><tspan
        sodipodi:role="line"
        id="tspan21"
-       x="243.91862"
+       x="267.91864"
        y="366.38705">Stop</tspan></text>
   <text
      xml:space="preserve"
@@ -873,4 +801,52 @@
        id="tspan22"
        x="509.38092"
        y="98.158928">SR-Latch</tspan></text>
+  <g
+     shape-node=""
+     id="g29"
+     transform="translate(3.63088,45.745338)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-14"
+       d="m 147,137 h -6.6 c -4.4,0 -6.6,3.33333 -6.6,10 v 9.5 c 0,6.33333 -1.56435,8.2828 -5.83102,8.2828 H 109.8993"
+       fill="none"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="stroke"
+       id="path27"
+       style="stroke-width:4.0252;stroke-dasharray:none"
+       sodipodi:nodetypes="cssssc" />
+  </g>
+  <g
+     shape-node=""
+     id="g35"
+     transform="translate(241.53017,64.477841)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <path
+       cell-id="qAA5lH56HYY55fxUQBfS-13"
+       d="m 147,107 -5.15793,0.0604 c -6.6662,0.0781 -10,-3.33335 -10,-9.729807 0,-6.39646 -2.57469,-9.063126 -9.24136,-9.063126 h -13.5"
+       fill="none"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="stroke"
+       id="path32"
+       style="stroke-width:4.0252;stroke-dasharray:none"
+       sodipodi:nodetypes="cszsc" />
+  </g>
+  <g
+     shape-node=""
+     id="g36"
+     transform="translate(-289.26581,31.048132)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <circle
+       cell-id="qAA5lH56HYY55fxUQBfS-28"
+       cx="562.97998"
+       cy="269.98001"
+       fill="#ffffff"
+       stroke="#000000"
+       pointer-events="all"
+       id="circle35"
+       r="7.184"
+       style="stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
 </svg>

@@ -17,13 +17,13 @@ Considering the several inputs to control the tool, the following logic diagram 
 
 
 
-## Stage 1 || two relays
+## Stage 1 || S-R Relays
 Two relays that are actived directly by the microcontroller. They act as the `SET` and `RESET` controls of a classic [set-reset latch](https://en.wikipedia.org/wiki/Flip-flop_(electronics)#Simple_set-reset_latches) that enables the tool to be turned on. This stage is also able to interrupted by the E-Stops.
 
 ![Stage One, Set Relay Diagram](./img/s1-set.png) 
 ![Stage One, Reset Relay Diagram](./img/s1-reset.png)
 
-## Stage 2 || mains control
+## Stage 2 || Mains Control
 A single relay that is controlled by, and controls,mains-level power. This stage is also able to interrupted by the E-Stops.
     * The main role of this stage is to provide power to activate the third stage.
     * There are multiple alternative versions of the `Omron-MY2-02` relay, so you can choose one for your needed voltage. [This relay must be hand-soldered into place, for this reason.]

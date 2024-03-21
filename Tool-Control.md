@@ -1,12 +1,13 @@
 <!-- Tool Control -->
 
-> [!CAUTION]
+> [!WARNING]
 > This section is incomplete.
-
-_This will explain how the systems for controlling a tool works._
 
 # Core Functionality
 **Control power to the attached tool.** A series of relays coordinate to provide or limit power to the eponymous tool. 
+
+## Simple Use Explanation
+In order to control a tool, add an appropriate contactor in the box and use it to link the tool to power (this is the Stage 3 relay, as described below). Then, the contactor will be activated by power running from the two wires labeled `OUT` on the Wing Combo board. 
 
 ## Three Stages of Relays
 1. The First stage includes two relays, that are actived directly by the microcontroller. They act as the `SET` and `RESET` controls of a classic [set-reset latch](https://en.wikipedia.org/wiki/Flip-flop_(electronics)#Simple_set-reset_latches) that enables the tool to be turned on. This stage is also able to interrupted by the E-Stops.

@@ -3,4 +3,22 @@
 > [!CAUTION]
 > This section is incomplete.
 
-This will explain how the systems for controlling a tool works.
+_This will explain how the systems for controlling a tool works._
+
+# Core Functionality
+**Control power to the attached tool.** A series of relays coordinate to provide or limit power to the eponymous tool. 
+
+## Three Stages of Relays
+1. The First stage includes two relays, that are actived directly by the microcontroller. They act as the `SET` and `RESET` controls of a classic [set-reset latch](https://en.wikipedia.org/wiki/Flip-flop_(electronics)#Simple_set-reset_latches) that enables the tool to be turned on. This stage is also able to interrupted by the E-Stops.
+<!-- ![Stage One, Set Relay Diagram](./img/s1-set.png)  -->
+<!-- ![Stage One, Reset Relay Diagram](./img/s1-reset.png) -->
+2. Second stage is a single relay that is controlled by, and controls,mains-level power. This stage is also able to interrupted by the E-Stops.
+    * The main role of this stage is to provide power to activate the third stage.
+    * There are multiple alternative versions of the `Omron-MY2-02` relay, so you can choose one for your needed voltage. [This relay must be hand-soldered into place, for this reason.]
+    * _Technically you could power a tool directly from the output of the stage 2 relay. This is not recommended, as the current draw could exceed the circuit board maximum._
+
+<!-- ![Stage Two Relay Diagram](./img/s2-relay.png) -->
+3. The Third stage is an off-board [contactor](https://en.wikipedia.org/wiki/Contactor). Power to the tool is carried through the contactor. This structure allows for: 
+    * The current drawn by the tool itself is not passed through the Wing Board at all. 
+    * More flexibility in choosing the right contactor for the given application.
+    * Adding any specific power-filtering circuits that may be needed on a case-by-case basis.

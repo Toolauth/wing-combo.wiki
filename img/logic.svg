@@ -2,8 +2,8 @@
 <svg
    version="1.1"
    width="844.6203"
-   height="412.7554"
-   viewBox="-0.5 -0.5 844.62031 412.7554"
+   height="412.74954"
+   viewBox="-0.5 -0.5 844.62031 412.74954"
    animation="{&quot;meta&quot;:{&quot;version&quot;:20230504,&quot;patch&quot;:1},&quot;page&quot;:{&quot;animationInfo&quot;:{}},&quot;infos&quot;:[{&quot;cell&quot;:{&quot;id&quot;:&quot;0&quot;,&quot;parentId&quot;:null,&quot;childrenIds&quot;:[&quot;1&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;1&quot;,&quot;parentId&quot;:&quot;0&quot;,&quot;childrenIds&quot;:[&quot;qAA5lH56HYY55fxUQBfS-4&quot;,&quot;qAA5lH56HYY55fxUQBfS-5&quot;,&quot;qAA5lH56HYY55fxUQBfS-6&quot;,&quot;qAA5lH56HYY55fxUQBfS-7&quot;,&quot;qAA5lH56HYY55fxUQBfS-15&quot;,&quot;qAA5lH56HYY55fxUQBfS-8&quot;,&quot;qAA5lH56HYY55fxUQBfS-9&quot;,&quot;qAA5lH56HYY55fxUQBfS-12&quot;,&quot;qAA5lH56HYY55fxUQBfS-13&quot;,&quot;qAA5lH56HYY55fxUQBfS-14&quot;,&quot;qAA5lH56HYY55fxUQBfS-10&quot;,&quot;qAA5lH56HYY55fxUQBfS-11&quot;,&quot;qAA5lH56HYY55fxUQBfS-16&quot;,&quot;qAA5lH56HYY55fxUQBfS-17&quot;,&quot;qAA5lH56HYY55fxUQBfS-19&quot;,&quot;qAA5lH56HYY55fxUQBfS-20&quot;,&quot;qAA5lH56HYY55fxUQBfS-18&quot;,&quot;qAA5lH56HYY55fxUQBfS-27&quot;,&quot;qAA5lH56HYY55fxUQBfS-28&quot;,&quot;qAA5lH56HYY55fxUQBfS-30&quot;],&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-4&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;jyH9enGAubne.QD2&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;jyH9enGAubne.QD3&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-5&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;mxgraph.basic.octagon2&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;vlUDenGAubne.QE3&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;vlUDenGAubne.QE4&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-6&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;jyH9enGAubne.QD2&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;jyH9enGAubne.QD3&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-7&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;parallelogram&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;Bk9DenGAubne.QGC&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;Bk9DenGAubne.QGD&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-15&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-8&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;mxgraph.electrical.logic_gates.logic_gate&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;ErnDenGAubne.QGQ&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;ErnDenGAubne.QGR&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-9&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;G0IjenGAubne.QHk&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;G0IjenGAubne.QHl&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-12&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-13&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-14&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-10&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;mxgraph.electrical.logic_gates.logic_gate&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;KWcjenGAubne.QHq&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;KWcjenGAubne.QHr&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-11&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-16&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;mxgraph.electrical.logic_gates.logic_gate&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;_qATenGAubne.QJM&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;_qATenGAubne.QJN&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-17&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;mxgraph.electrical.logic_gates.logic_gate&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;ujQTenGAubne.QJa&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;ejQTenGAubne.QJb&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-19&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-20&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-18&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;mxgraph.electrical.logic_gates.logic_gate&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;.5YTenGAubne.QJg&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;.5YTenGAubne.QJh&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-27&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:null,&quot;vertex&quot;:false,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:null},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-28&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;mxgraph.electrical.logic_gates.inverting_contact&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;YTVzenGAubne.QLK&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;YTVzenGAubne.QLL&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}},{&quot;cell&quot;:{&quot;id&quot;:&quot;qAA5lH56HYY55fxUQBfS-30&quot;,&quot;parentId&quot;:&quot;1&quot;,&quot;childrenIds&quot;:null,&quot;groupParentId&quot;:null,&quot;groupChildrenIds&quot;:null,&quot;shapeType&quot;:&quot;hexagon&quot;,&quot;vertex&quot;:true,&quot;maskedCell&quot;:false,&quot;webComponentType&quot;:null},&quot;animationInfo&quot;:{&quot;name&quot;:&quot;Element&quot;,&quot;startTime&quot;:1,&quot;duration&quot;:1,&quot;loopForever&quot;:false,&quot;animations&quot;:[{&quot;id&quot;:&quot;EJoLenGAubne.QM0&quot;,&quot;startTime&quot;:0,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null},{&quot;id&quot;:&quot;EJoLenGAubne.QM1&quot;,&quot;startTime&quot;:1.5,&quot;duration&quot;:1,&quot;type&quot;:&quot;Always Show&quot;,&quot;animationId&quot;:null,&quot;animationOptions&quot;:null,&quot;animationJsonData&quot;:null}]}}],&quot;pageMeta&quot;:{&quot;audios&quot;:[],&quot;videos&quot;:[],&quot;characters&quot;:[],&quot;video_duration&quot;:1,&quot;page_width&quot;:1100,&quot;page_height&quot;:850,&quot;page_hash&quot;:&quot;e7920471-3d0d-4249-9ee4-13786797eb35&quot;}}"
    id="svg42"
    sodipodi:docname="logic.svg"
@@ -27,9 +27,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      showgrid="false"
-     inkscape:zoom="1.3181495"
-     inkscape:cx="399.42358"
-     inkscape:cy="170.31452"
+     inkscape:zoom="1"
+     inkscape:cx="469.5"
+     inkscape:cy="255.5"
      inkscape:window-width="1920"
      inkscape:window-height="991"
      inkscape:window-x="-9"
@@ -45,6 +45,82 @@
        type="text/css"
        id="style2">@import url(&quot;https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap&quot;);&#10;@import url(&quot;https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap&quot;);&#10;</style>
   </defs>
+  <path
+     id="path49"
+     style="color:#000000;fill:#ffffff;fill-opacity:1;stroke-miterlimit:10;-inkscape-stroke:none"
+     d="m 274.2359,164.13083 c -1.14698,0.41881 -2.32079,0.0346 -3.52343,0.17188 h -42.67774 v 7.05664 c 67.31832,-0.006 -21.3624,0.0178 45.9553,-0.0331 z"
+     sodipodi:nodetypes="cccccc" />
+  <path
+     id="path54"
+     style="color:#000000;fill:#ffffff;fill-opacity:1;stroke-miterlimit:10;-inkscape-stroke:none"
+     d="m 385.31055,53.318359 c -3.91867,0.08745 -7.96795,2.079872 -9.77129,5.680594 -1.86051,3.394628 -1.69238,7.40589 -1.65861,11.132688 0.0139,14.379944 -0.048,28.76181 0.0566,43.140509 0.13758,3.38755 0.90032,7.08591 3.54722,9.43657 1.91504,1.71305 4.60845,2.16374 7.09518,1.96901 h 47.08633 v -6.29101 c -2.58199,-0.0987 -47.18605,0.15769 -49.72503,-0.13485 -1.12887,-0.70065 -1.23274,-2.20096 -1.5074,-3.37492 -0.49012,-3.29707 -0.14788,-6.68742 -0.25402,-10.04922 0.0141,-13.214008 -0.0482,-26.429871 0.0553,-39.642684 0.1265,-2.035882 0.94028,-4.423199 3.04691,-5.152486 2.16002,-0.758391 4.39728,-0.293466 6.60178,-0.418915 11.86498,0.02113 23.72995,0.0441 35.59493,0.06409 0.007,-2.097648 0.0103,-4.195312 0.0137,-6.292968 -13.39381,-0.02995 -26.78808,-0.05411 -40.18164,-0.06641 z"
+     sodipodi:nodetypes="scccccccccccccccss" />
+  <path
+     id="path53"
+     style="color:#000000;fill:#ffffff;fill-opacity:1;stroke-miterlimit:10;-inkscape-stroke:none"
+     d="m 362.20508,149.5957 h -32.71094 v 6.29492 c 5.52627,0.057 31.05081,-0.10757 36.56392,0.1081 1.50386,0.11954 3.31132,0.75249 3.70896,2.39383 0.83429,2.60044 0.14423,5.4323 1.05457,8.0233 0.99372,3.80036 4.1846,6.93311 8.04082,7.75837 3.40724,0.85489 48.95874,0.37861 52.40321,0.44101 0.78971,-0.48974 0.2817,-1.52233 0.40773,-2.26053 -0.0159,-1.34349 -0.0334,-2.68697 -0.0484,-4.03048 -3.10791,-0.0831 -48.18979,0.33838 -51.21875,-0.2168 -1.83273,-0.43201 -3.39906,-1.9543 -3.63663,-3.86176 -0.49771,-2.59422 -0.0372,-5.33079 -1.00404,-7.84388 -0.99396,-3.07454 -3.64626,-5.53228 -6.80664,-6.23969 -2.19642,-0.59857 -4.496,-0.57745 -6.75386,-0.56639 z"
+     sodipodi:nodetypes="ccccccccccccccsc" />
+  <path
+     id="path55"
+     style="color:#000000;fill:#ffffff;fill-opacity:1;stroke-miterlimit:10;-inkscape-stroke:none"
+     d="m 673.61523,52.84375 c -83.13665,0.179725 -166.27377,0.355826 -249.41015,0.533203 -0.92236,0.0015 -1.14439,1.078762 -0.99201,1.804679 0.0198,1.4958 -0.0138,2.997371 0.0115,4.496102 89.14779,-0.19043 178.29557,-0.384385 267.44336,-0.576172 1.92145,-0.0434 4.11594,0.91918 4.73828,2.898438 1.04995,2.679651 0.58885,5.570645 0.72572,8.355838 0.25419,30.393762 0.50837,60.787512 0.76256,91.181272 -0.0728,2.18659 -0.0206,4.66883 -1.44531,6.54101 -1.01393,0.60225 -2.29598,0.16911 -3.35703,0.30079 -1.56263,0 -3.12526,0 -4.68789,0 0,2.10091 0,4.20182 0,6.30273 2.92745,-0.11304 5.91982,0.22873 8.85035,-0.24364 3.19696,-0.7573 5.59359,-3.60375 6.2691,-6.75521 1.07867,-4.11517 0.51143,-8.40672 0.61302,-12.58198 -0.25927,-30.10787 -0.4749,-60.217248 -0.79103,-90.323906 -0.17266,-3.838204 -1.71151,-7.912416 -5.05847,-10.063447 -2.6495,-1.77761 -5.9537,-2.015541 -9.05211,-1.914548 -4.87331,0.01495 -9.74662,0.02989 -14.61993,0.04484 z" />
+  <path
+     id="path52"
+     style="color:#000000;fill:#ffffff;fill-opacity:1;stroke-miterlimit:10;-inkscape-stroke:none"
+     d="m 287.2359,164.13083 c -1.14698,0.41881 -2.32079,0.0346 -3.52343,0.17188 h -68.67774 v 7.05664 c 67.31832,-0.006 4.6376,0.0178 71.9553,-0.0331 z"
+     sodipodi:nodetypes="cccccc" />
+  <path
+     id="path51"
+     style="color:#000000;fill:#ffffff;fill-opacity:1;stroke-miterlimit:10;-inkscape-stroke:none"
+     d="m 742.32448,167.91364 c -1.14698,0.41881 -2.32079,0.0346 -3.52343,0.17188 h -68.67774 v 7.05664 c 67.31832,-0.006 4.6376,0.0178 71.9553,-0.0331 z"
+     sodipodi:nodetypes="cccccc" />
+  <path
+     id="path50"
+     style="color:#000000;fill:#ffffff;fill-opacity:1;stroke-miterlimit:10;-inkscape-stroke:none"
+     d="m 594.08206,142.91364 c -1.14698,0.41881 -2.32079,0.0346 -3.52343,0.17188 h -68.67774 v 7.05664 c 67.31832,-0.006 4.6376,0.0178 71.9553,-0.0331 z"
+     sodipodi:nodetypes="cccccc" />
+  <path
+     id="path48"
+     style="color:#000000;fill:#ffffff;fill-opacity:1;stroke-miterlimit:10;-inkscape-stroke:none"
+     d="m 543.92578,193.00586 c -3.96012,-0.0602 -7.55147,3.05919 -8.4058,6.86626 -1.28852,4.37284 -0.68456,8.98966 -0.84088,13.45249 -0.0276,21.19593 -0.0233,42.39307 -0.098,63.58821 -0.10454,1.85189 -0.15119,3.89828 -1.36622,5.4153 -1.14698,0.41881 -2.32079,0.0346 -3.52343,0.17188 -66.22592,0 -132.45183,0 -198.67774,0 0,2.35221 0,4.70443 0,7.05664 67.31832,-0.006 134.6376,0.0178 201.9553,-0.0331 3.84828,-0.17959 7.14571,-3.34644 7.9282,-7.04737 1.20961,-4.35093 0.6218,-8.92083 0.77727,-13.34764 0.0213,-20.8625 0.0426,-41.725 0.0638,-62.5875 0.0894,-2.06582 0.0473,-4.46177 1.33203,-6.26954 1.09594,-0.50284 2.33596,-0.0655 3.49375,-0.21678 17.38099,6.4e-4 34.76198,0.001 52.14297,0.002 0.006,-2.35025 0.007,-4.70052 0.01,-7.05078 -18.26341,6.8e-4 -36.52897,-0.004 -54.79102,0 z" />
+  <path
+     id="path43"
+     style="color:#000000;fill:#ffffff;fill-opacity:1;stroke-miterlimit:10;-inkscape-stroke:none"
+     d="m 262.88867,297.87695 c -24.8711,0.17789 -49.74386,0.30509 -74.61368,0.54948 -3.86382,0.17246 -7.93188,1.85869 -9.96657,5.30273 -1.99215,3.1803 -2.00549,7.09692 -1.92756,10.7017 0,4.07773 0,8.15547 0,12.2332 2.09831,0 4.19661,0 6.29492,0 0.0582,-5.6819 -0.10987,-11.36198 0.10979,-17.03074 0.21129,-1.92726 1.34124,-3.95425 3.33943,-4.45463 2.48189,-0.81418 5.13884,-0.39835 7.72539,-0.52958 26.61225,-0.17955 53.22488,-0.3006 79.83711,-0.48309 -0.0143,-2.09702 -0.0293,-4.19403 -0.0469,-6.29102 -3.58398,5.1e-4 -7.16796,10e-4 -10.75195,0.002 z" />
+  <path
+     id="path42"
+     style="color:#000000;fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-miterlimit:10;stroke-dasharray:none;-inkscape-stroke:none"
+     d="m 161.38174,268.3797 c -4.81671,-0.0601 -9.92151,1.28876 -13.35279,4.84179 -3.80694,3.87872 -5.41748,9.32326 -6.11083,14.58563 -0.85624,6.70428 0.0292,13.57656 -1.61729,20.1898 -0.51911,1.95038 -1.06942,3.90821 -2.50964,5.35545 -1.03767,1.06976 -2.53992,1.42651 -3.98171,1.46483 -2.83933,0.15544 -5.68495,0.002 -8.53633,0.0625 h -13.87969 v 6.29688 c 7.68355,-0.0461 15.37308,0.10072 23.05128,-0.0995 3.58158,-0.25215 7.24707,-1.87562 9.22533,-4.98434 2.762,-3.97524 3.40624,-8.92791 3.84695,-13.62937 0.50285,-6.73663 -0.289,-13.71494 2.12554,-20.12414 1.04286,-2.91029 3.06016,-5.64644 6.0302,-6.77788 3.29534,-1.23376 6.81725,-0.80966 10.25035,-0.91308 32.58457,-0.14947 75.16905,-0.31621 107.75355,-0.47754 -0.005,-2.09701 -0.0167,-4.19401 -0.0254,-6.29102 -34.08985,0.16295 -78.17968,0.33396 -112.26953,0.5 z"
+     sodipodi:nodetypes="sccccccccccccccccss" />
+  <path
+     cell-id="qAA5lH56HYY55fxUQBfS-19"
+     d="m 262.53018,271.02814 -101.13193,0.5 c -6.66659,0.033 -16.78495,1.77736 -16.78495,23.90605 0,22.12869 -6.4725,22.59395 -13.13917,22.59395 h -18.94395"
+     fill="none"
+     stroke="#000000"
+     stroke-miterlimit="10"
+     pointer-events="stroke"
+     id="path38"
+     sodipodi:nodetypes="cszsc"
+     style="stroke-width:4.0252;stroke-dasharray:none" />
+  <g
+     shape-node=""
+     id="g41"
+     transform="translate(3.63088,45.745338)"
+     style="stroke-width:4.0252">
+    <path
+       id="path41"
+       style="color:#000000;fill:#ffffff;fill-opacity:1;stroke-miterlimit:10;-inkscape-stroke:none"
+       d="m 140.39062,133.85352 c -3.80301,-0.0904 -7.52536,2.47341 -8.67012,6.12667 -1.53439,4.1024 -0.93505,8.56977 -1.08378,12.82411 -0.0217,2.70858 0.24786,5.40095 -0.5293,8.04531 -0.27238,0.74885 -1.10557,0.79141 -1.77515,0.74599 -5.13766,0.0893 -10.31162,0.007 -15.46821,0.0372 -1.36745,0 -2.73489,0 -4.10234,0 0,2.09961 0,4.19922 0,6.29883 6.90833,-0.0439 13.82355,0.0937 20.72615,-0.0863 2.89347,-0.25982 5.72741,-2.14783 6.59563,-5.0028 1.2555,-3.42914 0.72975,-7.15011 0.87847,-10.69646 0.0486,-3.21732 -0.29261,-6.46439 0.54005,-9.61817 0.29382,-1.18885 1.18525,-2.44064 2.54898,-2.362 1.7457,-0.0574 3.4867,0.021 5.24861,-0.0175 8.27904,0 16.55807,0 24.83711,0 0,-2.09896 0,-4.19792 0,-6.29688 -9.91537,6e-4 -19.83073,0.001 -29.7461,0.002 z" />
+  </g>
+  <path
+     id="path36"
+     style="color:#000000;fill:#ffffff;fill-opacity:1;stroke-miterlimit:10;-inkscape-stroke:none"
+     d="m 216.35156,102.26953 c 0.026,8.92929 -0.0668,17.86159 0.0664,26.78889 0.32678,4.32369 3.25816,8.32908 7.30843,9.90175 4.9673,2.21597 10.53057,1.91669 15.84083,1.93436 h 30.20039 v -6.29492 c -6.48773,-0.0583 -30.97219,0.11169 -37.44754,-0.11416 -3.0338,-0.23601 -6.38517,-0.74627 -8.59389,-3.04142 -1.47741,-1.8375 -1.00695,-4.32192 -1.07576,-6.49794 v -23.05547 c -2.09961,1e-5 -4.19922,0 -6.29883,0 v 0.37891 z"
+     sodipodi:nodetypes="scccccccccccs" />
+  <path
+     id="path39"
+     style="color:#000000;fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-miterlimit:10;stroke-dasharray:none;-inkscape-stroke:none"
+     d="m 118.16797,132.35938 c -2.09174,0.0176 -4.18358,0.0465 -6.27539,0.0215 0,2.09766 0,4.19531 0,6.29297 3.60705,-0.0139 7.21352,0.0468 10.81836,-0.043 1.37172,0.073 2.82802,0.0847 4.08882,0.67928 1.47646,0.86005 1.91823,2.74882 1.79884,4.31042 0.0639,3.47107 1.06305,7.17441 3.78182,9.51794 2.62927,2.26616 6.18615,2.83544 9.53052,2.77125 9.95221,-0.006 19.90442,-0.0114 29.85664,-0.0172 0,-2.09896 0,-4.19792 0,-6.29688 -8.92165,-0.0169 -17.84519,0.0338 -26.76563,-0.0254 -2.66596,1.3e-4 -5.59762,0.29139 -8.15289,-0.82558 -1.42161,-0.7929 -1.93548,-2.53416 -1.8432,-4.0709 -0.0921,-3.00694 -0.42691,-6.26626 -2.46224,-8.64789 -1.9223,-2.27338 -4.88927,-3.40343 -7.75456,-3.63922 -2.19932,-0.0598 -4.40641,-0.0386 -6.62109,-0.0273 z" />
   <g
      id="g19"
      transform="translate(32.017576,48.015544)">
@@ -406,86 +482,6 @@
        id="path15"
        style="fill:#ff7575;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none" />
   </g>
-  <g
-     shape-node=""
-     id="g16"
-     transform="matrix(0.82396128,0,0,1,13.74284,-30.471857)"
-     style="fill:#392c2c;fill-opacity:1;stroke-width:4.43439;stroke-dasharray:none">
-    <rect
-       cell-id="qAA5lH56HYY55fxUQBfS-9"
-       x="0.5"
-       y="136"
-       width="120"
-       height="60"
-       rx="10.922843"
-       ry="9"
-       fill="#ffffff"
-       stroke="#000000"
-       pointer-events="all"
-       id="rect15"
-       style="fill:#392c2c;fill-opacity:1;stroke-width:4.43439;stroke-dasharray:none" />
-  </g>
-  <g
-     shape-node=""
-     text-node=""
-     id="g18"
-     transform="translate(6.5301747,-30.471857)"
-     style="stroke-width:4.0252;stroke-dasharray:none">
-    <g
-       cell-id="qAA5lH56HYY55fxUQBfS-9"
-       transform="translate(-0.5,-0.5)"
-       id="g17"
-       style="stroke-width:4.0252;stroke-dasharray:none">
-      <switch
-         cell-id="qAA5lH56HYY55fxUQBfS-9"
-         id="switch16"
-         style="stroke-width:4.0252;stroke-dasharray:none">
-        <foreignObject
-           cell-id="qAA5lH56HYY55fxUQBfS-9"
-           style="overflow: visible; text-align: left;"
-           pointer-events="none"
-           width="100%"
-           height="100%"
-           requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
-          <xhtml:div
-             style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 166px; margin-left: 2px;">
-            <xhtml:div
-               style="box-sizing: border-box; font-size: 0; text-align: center; ">
-              <xhtml:div
-                 ani=""
-                 style="display: inline-block; font-size: 18px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2000000000000002; pointer-events: all; word-break: break-word; white-space: normal; word-wrap: normal; ">
-                <xhtml:font
-                   style="font-size: 18px">ESP32 Enabled</xhtml:font>
-              </xhtml:div>
-            </xhtml:div>
-          </xhtml:div>
-        </foreignObject>
-        <svg
-           width="100%"
-           height="100%"
-           version="1.1"
-           id="svg16"
-           style="stroke-width:4.0252;stroke-dasharray:none">
-          <defs
-             id="defs16">
-            <path
-               id="oJSLenGAubne.QM6"
-               d="M 27.9625,164.09995 H 94.025 m -66.0625,21.6 H 94.025" />
-          </defs>
-          <text
-             fill="#000000"
-             font-size="18px"
-             font-family="Helvetica, 'VP Default'"
-             font-weight="400"
-             id="text16"
-             style="stroke-width:4.0252;stroke-dasharray:none"><textPath
-               xlink:href="#oJSLenGAubne.QM6"
-               id="textPath16"
-               style="fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">ESP32 Enabled</textPath></text>
-        </svg>
-      </switch>
-    </g>
-  </g>
   <path
      cell-id="qAA5lH56HYY55fxUQBfS-12"
      d="m 219.50111,103.02814 -2e-5,24.7172 c 0,6.66667 5.1883,10 15.56489,10 h 15.56489"
@@ -506,22 +502,16 @@
      id="path46"
      sodipodi:nodetypes="cssssc"
      style="stroke-width:4.0252;stroke-dasharray:none" />
-  <g
-     shape-node=""
-     id="g21"
-     transform="matrix(1,0,0,-1,-7.9698258,301.52814)"
-     style="stroke-width:4.0252;stroke-dasharray:none">
-    <path
-       cell-id="qAA5lH56HYY55fxUQBfS-14"
-       d="m 158.60071,148.7828 h -6.6 c -4.4,0 -12.23683,-0.72919 -12.23683,8.89078 0,9.61997 -8.09721,8.32642 -12.36388,8.32642 H 121"
-       fill="none"
-       stroke="#000000"
-       stroke-miterlimit="10"
-       pointer-events="stroke"
-       id="path20"
-       style="stroke-width:4.0252;stroke-dasharray:none"
-       sodipodi:nodetypes="cszsc" />
-  </g>
+  <path
+     cell-id="qAA5lH56HYY55fxUQBfS-14"
+     d="m 150.63088,152.74534 h -6.6 c -4.4,0 -12.23683,0.72919 -12.23683,-8.89078 0,-9.61997 -8.09721,-8.32642 -12.36388,-8.32642 h -6.4"
+     fill="none"
+     stroke="#000000"
+     stroke-miterlimit="10"
+     pointer-events="stroke"
+     id="path20"
+     style="stroke-width:4.0252;stroke-dasharray:none"
+     sodipodi:nodetypes="cszsc" />
   <g
      shape-node=""
      id="g22"
@@ -580,7 +570,8 @@
        stroke-miterlimit="10"
        pointer-events="all"
        id="path29"
-       style="stroke-width:4.0252;stroke-dasharray:none" />
+       style="stroke-width:4.0252;stroke-dasharray:none"
+       sodipodi:nodetypes="cccccc" />
     <path
        cell-id="qAA5lH56HYY55fxUQBfS-18"
        d="m 310,286.5 c 17.47,0.56 33.06,12.25 40,30 -6.94,17.75 -22.53,29.44 -40,30 h -25 c 10.72,-18.56 10.72,-41.44 0,-60 z"
@@ -595,7 +586,7 @@
      shape-node=""
      id="g32"
      style="fill:#fbff62;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"
-     transform="translate(-0.12982476,-74.471857)">
+     transform="translate(-0.12982475,-74.471857)">
     <path
        cell-id="qAA5lH56HYY55fxUQBfS-30"
        d="m 742,206 h 80 l 20,40 -20,40 h -80 l -20,-40 z"
@@ -611,7 +602,7 @@
      text-node=""
      id="g34"
      style="fill:#000000;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none"
-     transform="translate(-0.12982476,-74.471857)">
+     transform="translate(-0.12982475,-74.471857)">
     <g
        cell-id="qAA5lH56HYY55fxUQBfS-30"
        transform="translate(-0.5,-0.5)"
@@ -703,22 +694,6 @@
      id="path44"
      sodipodi:nodetypes="cssssc"
      style="stroke-width:4.0252;stroke-dasharray:none" />
-  <g
-     shape-node=""
-     id="g39"
-     transform="translate(-7.4698248,-30.471857)"
-     style="stroke-width:4.0252;stroke-dasharray:none">
-    <path
-       cell-id="qAA5lH56HYY55fxUQBfS-19"
-       d="M 270,301.5 168.86807,302 c -6.66659,0.033 -16.78495,1.77736 -16.78495,23.90605 0,22.12869 -6.4725,22.59395 -13.13917,22.59395 H 120"
-       fill="none"
-       stroke="#000000"
-       stroke-miterlimit="10"
-       pointer-events="stroke"
-       id="path38"
-       sodipodi:nodetypes="cszsc"
-       style="stroke-width:4.0252;stroke-dasharray:none" />
-  </g>
   <g
      shape-node=""
      id="g40"
@@ -848,5 +823,85 @@
        id="circle35"
        r="7.184"
        style="stroke-width:4.0252;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     id="g16"
+     transform="matrix(0.82396128,0,0,1,13.74284,-30.471857)"
+     style="fill:#392c2c;fill-opacity:1;stroke-width:4.43439;stroke-dasharray:none">
+    <rect
+       cell-id="qAA5lH56HYY55fxUQBfS-9"
+       x="0.5"
+       y="136"
+       width="120"
+       height="60"
+       rx="10.922843"
+       ry="9"
+       fill="#ffffff"
+       stroke="#000000"
+       pointer-events="all"
+       id="rect15"
+       style="fill:#392c2c;fill-opacity:1;stroke-width:4.43439;stroke-dasharray:none" />
+  </g>
+  <g
+     shape-node=""
+     text-node=""
+     id="g18"
+     transform="translate(6.5301747,-30.471857)"
+     style="stroke-width:4.0252;stroke-dasharray:none">
+    <g
+       cell-id="qAA5lH56HYY55fxUQBfS-9"
+       transform="translate(-0.5,-0.5)"
+       id="g17"
+       style="stroke-width:4.0252;stroke-dasharray:none">
+      <switch
+         cell-id="qAA5lH56HYY55fxUQBfS-9"
+         id="switch16"
+         style="stroke-width:4.0252;stroke-dasharray:none">
+        <foreignObject
+           cell-id="qAA5lH56HYY55fxUQBfS-9"
+           style="overflow: visible; text-align: left;"
+           pointer-events="none"
+           width="100%"
+           height="100%"
+           requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+          <xhtml:div
+             style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 166px; margin-left: 2px;">
+            <xhtml:div
+               style="box-sizing: border-box; font-size: 0; text-align: center; ">
+              <xhtml:div
+                 ani=""
+                 style="display: inline-block; font-size: 18px; font-family: &quot;Helvetica&quot;, &quot;VP Default&quot;; color: #000000; line-height: 1.2000000000000002; pointer-events: all; word-break: break-word; white-space: normal; word-wrap: normal; ">
+                <xhtml:font
+                   style="font-size: 18px">ESP32 Enabled</xhtml:font>
+              </xhtml:div>
+            </xhtml:div>
+          </xhtml:div>
+        </foreignObject>
+        <svg
+           width="100%"
+           height="100%"
+           version="1.1"
+           id="svg16"
+           style="stroke-width:4.0252;stroke-dasharray:none">
+          <defs
+             id="defs16">
+            <path
+               id="oJSLenGAubne.QM6"
+               d="M 27.9625,164.09995 H 94.025 m -66.0625,21.6 H 94.025" />
+          </defs>
+          <text
+             fill="#000000"
+             font-size="18px"
+             font-family="Helvetica, 'VP Default'"
+             font-weight="400"
+             id="text16"
+             style="stroke-width:4.0252;stroke-dasharray:none"><textPath
+               xlink:href="#oJSLenGAubne.QM6"
+               id="textPath16"
+               style="fill:#ffffff;fill-opacity:1;stroke-width:4.0252;stroke-dasharray:none">ESP32 Enabled</textPath></text>
+        </svg>
+      </switch>
+    </g>
   </g>
 </svg>

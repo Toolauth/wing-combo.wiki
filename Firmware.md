@@ -11,6 +11,15 @@ Technically, the firmware is not part of the hardware (and what this Wiki is abo
 # 'Hello World' Examples
 There are several `hello world` examples, that are just meant to test that all the components are working as expected. They are provided in a variety of frameworks/ languages, but the ESPHome firmware is the one we mostly use.
 
+## ESPHome hello-world
+This is the "main" hello world program, as we see it. Since it is the one we use to test things.
+
+## Arduino hello-world
+more words about the Arduino version.
+
+## Python hello-world
+more words about the Python version.
+
 # Main Firmware
 The main firmware is much more complex than any of the `hello world` examples. The full firmware that the original creators use with the board isn't even in this repo: it is in the [cardsystem repo](https://github.com/makehaven/cardsystem). You can go there to learn more. Here, we have a basic logical flowchart to show what we do in that firmware, without going into much of the more technical details. 
 

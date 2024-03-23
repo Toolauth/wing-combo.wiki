@@ -22,3 +22,4 @@ The circuit board can:
 More information needed for use:
 * [Required external, End User Controls](Controls)
 * [Basic Breakdown of Standard Use](Standard-Use)
+* [Overview of Firmware, hello-world and more](Firmware)

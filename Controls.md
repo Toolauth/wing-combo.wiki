@@ -20,11 +20,7 @@ The steps below are only for the most-common use case of an implemented Combo Wi
 5. The User finishes using the tool and presses the red button. This cuts power to the tool, and the Combo Wing resets itself for the next session.
 
 # Detailed Tool Control Breakdown
-Tool Control is primarily the purview of firmware and the server. However, the broad strokes are shown here. Some things, like the logical diagram, are very dependent on the software involved. Other items, like the function of the
-buttons or the relays, are hard-wired and you can be reasonably sure that they will always operate in the same manner. Either way, it has all been included here for the primary use case; as it will add more clarity than confusion.
-
-## Logical Diagram
-![logic diagram, tool-control inputs](./img/tool-control.png)
+Tool Control is primarily the purview of firmware and the server. However, the broad strokes are shown here. Some things, like the [firmware logical diagram](Firmware), are very dependent on the software involved. Other items, like the function of the buttons or the relays, are hard-wired and you can be reasonably sure that they will always operate in the same manner. Either way, some of this has been included here for the primary use case; as it will add more clarity than confusion.
 
 ## Function of Controls by item
 These are all the end-user exposed items, for those who will see this device as mostly just a magical black-box.

@@ -24,4 +24,4 @@ more words about the Python version.
 The main firmware is much more complex than any of the `hello world` examples. The full firmware that the original creators use with the board isn't even in this repo: it is in the [cardsystem repo](https://github.com/makehaven/cardsystem). You can go there to learn more. Here, we have a basic logical flowchart to show what we do in that firmware, without going into much of the more technical details. 
 
 ## Logical Diagram
-![logic diagram, tool-control inputs](./img/tool-control.png)
+![logic diagram, tool-control inputs](./img/combo-wing.png)

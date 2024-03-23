@@ -4,3 +4,35 @@
 > This section is incomplete.
 
 This will explain how the User Controls are implemented.
+
+# Core Functionality
+**Use RFID reader for checking if a User is authorized. Then, allow User to turn on the tool and manage use with just a few physical buttons. All while tracking tool use in the background.** The hardware is all here on this wing, but it relies heavily on fully developed firmware and servers to achieve the goals set out above.
+
+# Simple Use Explanation
+The steps below are only for the most-common use case of an implemented Combo Wing as an abstracted 'box' that controls  User's access to a tool. There are lots of details and alternate paths these steps can branch into, but what is here is the idealized operation. More detail about alternate paths are described further down the page.
+
+1. User swipes their ID card on the RFID reader. 
+2. The Combo Wing responds with yes/no to authorization request, in the form of LED, buzzer and possible relay activation.
+    * The relay and larger green indicator lamp will come on if a User is authorized, and they may proceed through the following steps.
+3. Authorized Users press the green button within a short time window, and my use the attached tool. 
+    * The tool will 'timeout' if the green button is not pressed in time (usually ~ 1 minute after card swipe).
+4. The Combo Wing will automatically track the current drawn by the tool, to ensure that it is still in an ongoing session with a User.
+5. The User finishes using the tool and presses the red button. This cuts power to the tool, and the Combo Wing resets itself for the next session.
+
+# Detailed Tool Control Breakdown
+Tool Control is primarily the purview of firmware and the server. However, the broad strokes are shown here. Some things, like the logical diagram, are very dependent on the software involved. Other items, like the function of the
+buttons or the relays, are hard-wired and you can be reasonably sure that they will always operate in the same manner. Either way, it has all been included here for the primary use case; as it will add more clarity than confusion.
+
+## Logical Diagram
+![logic diagram, tool-control inputs](./img/tool-control.png)
+
+## Function of Controls by item
+These are all the end-user exposed items, for those who will see this device as mostly just a magical black-box.
+* RFID Reader
+* Green Button
+* Red Button
+* Emergency Stop [E-Stop] number 1
+* Emergency Stop [E-Stop] number 2
+* Red/Green LED indicator
+* Buzzer
+* Bypass Key

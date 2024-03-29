@@ -9,6 +9,8 @@
 # Simple Use Explanation
 In order to control a tool, add an appropriate contactor and use it to link the tool to power (this is the Stage 3 relay, as described below). Then, the contactor will be activated by power running from the two wires labeled `OUT` on the Wing Combo board. 
 
+The firmware for a board like this is extremely important. While this project does not guarantee a certain firmware, you can go look at the logic we generally use with [ESPHome](https://esphome.io/) on the [firmware](Firmware) page.
+
 # Three Stages of Relays
 Three layers of relays work to coordinate control of the tool. More details on each of the layers are provided below.
 

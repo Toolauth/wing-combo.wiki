@@ -7,7 +7,7 @@
 **Read a user's RFID card to request if they are authorized to use the tool.** 
 
 # Simple Use Explanation
-The end-user will swipe their RFID badge over a connected reader device, and that will prompt an authorization request to a remote server. A buzzer and LED give basic feedback for the authorization. The aforementioned server can then enable the tool (in the case of the combo-wing, the RFID read and tool-control are managed by the same board).
+The end-user will swipe their RFID badge over a connected reader device, and that will prompt an authorization request to a remote server. A buzzer and LED give basic feedback for the authorization. The aforementioned server can then enable the tool (in the case of the [wing-combo](https://github.com/Toolauth/wing-combo), the RFID read and tool-control are managed by the same board).
 
 # Implementation Details
 
@@ -16,7 +16,7 @@ For this project, the RFID reader was selected as a cheap, off-the-shelf retail 
 
 We just buy our PN532 boards from Amazon. [Here](https://www.amazon.com/s?k=pn532+module) is a pre-formatted Amazon search. We get the seemingly ubiquitous red-square boards, but any that connect a PN532 via I2C over a 4-pin JST connection should work.
 
-The 4-pin JST connectors that these boards use are really hard to put in backwards (provided they are soldered in right). You can use either of the two I2C connections on the combo-wing board; but they are also **the only connectors where the 4-pin JST should fit** on the combo-wing board. 
+The 4-pin JST connectors that these boards use are really hard to put in backwards (provided they are soldered in right). You can use either of the two I2C connections on the [wing-combo](https://github.com/Toolauth/wing-combo) board; but they are also **the only connectors where the 4-pin JST should fit** on the [wing-combo](https://github.com/Toolauth/wing-combo) board. 
 
 ## I2C pinout
 We connected the pins in this order on the JST connector:

@@ -14,3 +14,29 @@ A dedicated chip, the `ADE7953`, continuously monitors the electric current used
 With regard to the varying intervals of measurement: When the tool is in operation, the current is tracked many times a second. When the tool is off, the measurements happen every few minutes (as a heartbeat status check). 
 
 # An Index to track Electric Current usage
+The current sensor for the [wing-combo](https://github.com/Toolauth/wing-combo) is able to measure electric current usage very accurately. However, to trigger actions appropriate for each tool, ranges will be defined by certain cutoff values for different kinds of operation (more on setting these values, further down).
+
+## Index Range Definitions
+For the `current_index` or `tool_amp_index` we need to think about 5 levels of current:
+>0. **Tool OFF** - nothing turned on, and not in any active standby mode
+>1. **Tool ON, but in full idle** (think: controller on, motor not spinning)
+>2. **Tool ON & unloaded, spinning motor** (think: saw spinning, but not cutting wood)
+>3. **Tool ON & actively loaded/ cutting** (think: table saw is actively cutting wood)
+>4. **Tool ON & overloaded/ stalled** (think: table saw blade has jammed in a piece of wood)
+
+The zones described above can be difficult to visualize over time, so a graph is presented below. The red line shown in the graph, represents how electric current may be used by a tool. We can better understand what is going on by exploring this at a few levels. *Let's consider a [compound miter saw](https://en.wikipedia.org/wiki/Miter_saw#Power_miter_saw) for this example.*
+![graph showing current usage over time, with zones and call out points a-h](img/current-index.png)
+
+**First, the narrative version:**  Consider this brief narrative.  
+
+The saw is turned on and briefly left in standby - perhaps this means a light is on to aide in seeing what you're cutting. Then the user presses the switch that spins up the blade, before attempting a cut. Then they lower the blade into a piece of wood and make a cut. Without releasing the switch (the blade is still spinning) they raise the saw blade to stop cutting, and adjust the piece of wood. They start cutting again, and this time they can feel it overloading the blade, so they quickly ease out of the cut and let the blade spin down. After just a brief time, they fully turn the saw off. 
+
+**Second, Look at points:** Consider the saw's operation at each of the points described below.
+* **A:** The tool is totally powered-off, so we see zero-current on our current sensor.
+* **B:** The saw blade is spinning, but not cutting anything. We can expect this state to have relatively even energy-needs. However, it is possible to see some "spikes" at the beginning or end of operation in this state.
+* **C:** The tool is actively cutting a piece of wood. The electric current needed by the tool goes up to provide more energy for the cutting process. This is needed to counteract the friction of making such a cut. 
+* **D:** The tool returns to a state where it is spinning, but not cutting. This is nearly the same energy requirement as **B** for a healthy saw.
+* **E:** Another cut, which requires more power.
+* **F:** The saw is really overloaded. The saw blade is slowing due to heavy friction from the cut: this is a near-stall. Perhaps the saw is trying to cut through a thick knot in the wood, or a hidden metal screw. The user realizes this and takes action to stop operation. 
+* **G:** The sawblade has stopped spinning, and all that is powered on is an LED that is used to help illuminate the cut area. This is the standby state for our saw. Very minimal power usage. 
+* **H:** The tool is totally powered-off, so we see zero-current on our current sensor.

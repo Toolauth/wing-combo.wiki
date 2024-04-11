@@ -18,11 +18,11 @@ The current sensor for the [wing-combo](https://github.com/Toolauth/wing-combo) 
 
 ## Index Range Definitions
 For the `current_index` or `tool_amp_index` we need to think about 5 levels of current:
->0. **Tool OFF** - nothing turned on, and not in any active standby mode
->1. **Tool ON, but in full idle** (think: controller on, motor not spinning)
->2. **Tool ON & unloaded, spinning motor** (think: saw spinning, but not cutting wood)
->3. **Tool ON & actively loaded/ cutting** (think: table saw is actively cutting wood)
->4. **Tool ON & overloaded/ stalled** (think: table saw blade has jammed in a piece of wood)
+>0. **OFF** - nothing turned on, and not in any active standby mode
+>1. **Standby** (think: controller on, motor not spinning)
+>2. **Spinning** (think: saw spinning, but not cutting wood)
+>3. **Cutting** (think: table saw is actively cutting wood)
+>4. **Overload** (think: table saw blade has jammed in a piece of wood)
 
 The zones described above can be difficult to visualize over time, so a graph is presented below. The red line shown in the graph, represents how electric current may be used by a tool. We can better understand what is going on by exploring this at a few levels. *Let's consider a [compound miter saw](https://en.wikipedia.org/wiki/Miter_saw#Power_miter_saw) for this example.*
 ![graph showing current usage over time, with zones and call out points a-h](img/current-index.png)

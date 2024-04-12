@@ -15,7 +15,7 @@ A dedicated chip, the `ADE7953`, continuously monitors the electric current used
 
 With regard to the varying intervals of measurement: When the tool is in operation, the current is tracked many times a second. When the tool is off, the measurements happen every few minutes (as a heartbeat status check). 
 
-> [!INFORMATION]
+> [!IMPORTANT]
 > Everything below describes the [cardsystem](https://github.com/makehaven/cardsystem)/ESPHome [firmware](Firmware.md) the original creators use with this board. You may use it as inspiration for other applications, but the operation of the [wing-combo](https://github.com/Toolauth/wing-combo) does not strictly require this 
 
 # An Index to track Electric Current usage
@@ -64,7 +64,7 @@ In setting up a tool, threshold values that delineate the operating ranges must 
 5. Reinstall the firmware, and see that it reports the tool's status as desired. Repeat the steps above to tweak these values as necessary.
 
 # Calibrating the Current Measurements
-> ![INFORMATION]
+> ![NOTE]
 > The system will operate just fine without the calibration step described below, but values will not reflect reality. 
 
 Calibrating the current measurements requires almost the same process as described above, but you must set a calibration value that is a simple linear gain multiplier: 

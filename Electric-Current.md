@@ -4,7 +4,7 @@
 > This section is incomplete.
 
 # Core Functionality
-**Monitor the tool's use and status.** A specialized chip and [current clamp](https://en.wikipedia.org/wiki/Current_clamp) cn track electricl current usage and more, with aa resolution of approximately 10 milliamps.
+**Monitor the tool's use and status.** A specialized chip and [current clamp](https://en.wikipedia.org/wiki/Current_clamp) can track electrical current usage and more, with aa resolution of approximately 10 milliamps.
 
 # Simple Use Explanation
 A dedicated chip, the `ADE7953`, continuously monitors the electric current used by the tool at varying intervals. This chip can measure accurately down to about 10 milliamps, which is a very good assessment of how much energy is being used. After a bit of initial calibration, that current monitoring is translated into a `current_index` or `tool_amp_index` that maps the current to one of several states describing the tool's operation. In the [cardsystem](https://github.com/makehaven/cardsystem)/ESPHome [firmware](Firmware.md) this index is then used as a central mechanism of controlling the [wing-combo](https://github.com/Toolauth/wing-combo) board's operation.

@@ -1,10 +1,4 @@
 <!-- Firmware -->
-
-> [!CAUTION]
-> This section is incomplete.
-
-This will explain how the Firmware (might) work.
-
 # Simple Use Explanation
 Technically, the firmware is not part of the hardware (and what this Wiki is about). However, you really can't have any fun with the board without some firmware. So, here is some information that primarily relates to the main uses of this board, as the designers' see fit. Certainly, you can write/use whatever firmware you like. 
 

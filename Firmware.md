@@ -16,7 +16,7 @@ The firmware itself is located [here](https://github.com/Toolauth/wing-combo/tre
 
 ## Arduino hello-world
 > [!NOTE]
-> We <3 Arduino, but know we use this io_test less.
+> We ❤️ Arduino, but know we use this io_test less.
 
 This is the "second string" hello world program, as we see it.
 This firmware requires you to be running the [Arduino IDE](https://www.arduino.cc/en/software) somewhere. (Or [PlatformIO](https://platformio.org/) if you're *really fancy*.)

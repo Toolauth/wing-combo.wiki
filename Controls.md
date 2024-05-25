@@ -22,13 +22,30 @@ The steps below are only for the most-common use case of an implemented [wing-co
 # Detailed Tool Control Breakdown
 Tool Control is primarily the purview of firmware and the server. However, the broad strokes are shown here. Some things, like the [firmware logical diagram](Firmware), are very dependent on the software involved. Other items, like the function of the buttons or the relays, are hard-wired and you can be reasonably sure that they will always operate in the same manner. Either way, some of this has been included here for the primary use case; as it will add more clarity than confusion.
 
+![logic diagram, tool-control inputs](./img/logic.png)
+
+
 ## Function of Controls by item
 These are all the end-user exposed items, for those who will see this device as mostly just a magical black-box.
 * RFID Reader
-* Green Button
-* Red Button
-* Emergency Stop [E-Stop] number 1
-* Emergency Stop [E-Stop] number 2
+    * Observe the UUID on an RFID card, and start an authorization request
 * Red/Green LED indicator
+    * Feedback for authorization request: showing if request is accepted, denied, or errored
 * Buzzer
-* Bypass Key
+    * Audio feedback for authorization request: sounding off it request is accepter, denied, or errored
+* Bypass Key 🔑
+    * A physical key that can place the tool into 'enabled' state without authorization requests or server
+* Green Button
+    * Once the tool is in 'enabled' state, button can turn on the contactor and thus the tool
+* Red Button
+    * Once the tool has been turned on, can turn off the tool/ end user session
+    * This is the *ideal* way that a user would turn off the tool/ end a session
+* Emergency Stop [E-Stop] number 1
+    * Once the tool has been turned on, can turn off the tool/ end user session
+    * If left on, this can block tool operation from starting again
+    * meant to be a quick-stop for all power, in emergency situations
+* Emergency Stop [E-Stop] number 2
+    * Once the tool has been turned on, can turn off the tool/ end user session
+    * If left on, this can block tool operation from starting again
+    * meant to be a quick-stop for all power, in emergency situations
+

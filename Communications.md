@@ -33,13 +33,19 @@ The RFID reader breakout boards use I2C to communicate with the microcontroller,
 
 There is one unused 4-pin JST header for I2C communication on the [wing-combo](https://github.com/Toolauth/wing-combo) board, avaiable for unknown future expansion.
 
+![I2C connections](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/map/location-i2c.png)
+
 ## SPI
 There is one unused 6-pin JST header for SPI communication on the [wing-combo](https://github.com/Toolauth/wing-combo) board, avaiable for future expansion. One possible use the board's creators envisioned for this was to add [e-paper displays](https://esphome.io/components/display/waveshare_epaper.html) for more visual feedback to users. 
+
+![SPI connection](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/map/location-spi.png)
 
 ## USB
 The Microcontroller's USB port is the primary programming interface for the board. It can also be a useful venue for logging while setting up the microcontroller/ [wing-combo](https://github.com/Toolauth/wing-combo) board.
 
 There is one power-only female USB port on the board. [Along with a pair of 5V/GND solderable connection points.] This exists so that low-power daughter boards (perhaps for managing an [e-paper displays](https://esphome.io/components/display/waveshare_epaper.html)) can be added without impacting the limited computing power of one microcontroller.
+
+![USB connections](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/map/location-power-usb.png)
 
 ## Digital Input/ Output
 General Purpose Input and Ouput is used for some of the essential and low-level control of the [wing-combo](https://github.com/Toolauth/wing-combo) board.
@@ -55,6 +61,8 @@ switch:
     pin: GPIO16
     name: "set relay"
 ```
+Connection for the two stage 1 relays are already hardwired in place, therefore not shown. However, the relays are in the surrounding images as light blue rectangles.
+
 ### Bypass Key
 This key allows someone with the key to physically override any need for software authorization. As long as the key is "on" the tool will be left in its "enabled" mode via hardwired connection to the Set relay. This will even work if there is not a Feather microcontroller placed in the [wing-combo](https://github.com/Toolauth/wing-combo) board's socket.
 ```yaml
@@ -67,6 +75,8 @@ binary_sensor:
       mode:
         input: true
 ```
+![bypass key location](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/map/location-bypass-key.png)
+
 ### Red/Green Bicolor LED
 The binary LED is used to show visual feedback upon RFID card read. 
 * **RED** light shows a denied RFID authorization request
@@ -81,6 +91,9 @@ light:
     name: "Green LED"
     pin: GPIO33
 ```
+Location on the PCB is shown below:
+![Bicolor LED location](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/map/location-status-led.png)
+
 ### Piezo Buzzer
 The buzzer is used to provide audio feedback to indicate successful card read, and the reponse state: approved, denied, or error. This is all done with RTTTL audio encoding, so simple, recognizeable sounds can be played. 
 ```yaml
@@ -96,10 +109,10 @@ rtttl:
 "yes: d=32,o=5,b=90: 16e,16g,16b,16e,16g,16b" # Auth request approved
 "part_Jeopardy: d=4,o=6,b=140: c,f,c,f5,c,f,2c,c,f,c,f,a.,8g,8f,8e,8d,8c#,c,f,c,f5,c,f,2c,f.,8d,c,a#5,a5,g5,f5" # Auth Request error
 ```
+Connection for the Piezo Buzzer is already hardwired in place, therefore not shown. However, the part is in the surrounding images as a black circle with a central orange circle.
 
 ### E-Stop Low-Voltage Feedback
 The E-Stop is a critical part of controlling many tools. The [physical buttons](https://www.automationdirect.com/adc/shopping/catalog/pushbuttons_-z-_switches_-z-_indicators/emergency_stop_pushbuttons/ar22v0l-01e3r) control a stack of electrical switches. Two red, (Normally-Closed) switches operate at high voltage, and actaully cut power to the tool if activated. However, there is a [third, (Normally-Open) switch](https://www.automationdirect.com/adc/shopping/catalog/pushbuttons_-z-_switches_-z-_indicators/pushbutton_-z-_switch_-z-_indicator_accessories/contact_blocks_-z-_mounting_flanges/ar9b290) in the E-Stop that operates at 5 volts and lights a [BA9S indicator LED](https://a.co/d/16eJpAD) if the E-Stop is active. The state of this 5 volt indicator light circuit is monitored through a level shifter, and provides feedback to the microcontroller about the status of the E-Stop (without needing to directly interact with the high voltage switching).
-![e-stop wiring, snippet of schematic](img/e-stop-wiring.png)
 ```yaml
 binary_sensor:
   - platform: gpio
@@ -119,3 +132,10 @@ binary_sensor:
         input: true
         pullup: false
 ```
+Wiring diagram for low-voltage indicator LED and E-Stop sensing circuit. These are the three connections that go into the 3-pin JST conneciton for each E-Stop.
+
+![e-stop wiring, snippet of schematic](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/estop-config.png)
+
+Location for E-Stop hookup on the PCB is shown below. Blue arrows note high-voltage connections for each E-Stop.
+
+![E-Stop hookup location](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/map/location-two-estop.png)

@@ -14,7 +14,7 @@ Details of these/ available protocols are listed below.
 Several communication protocols are available with an ESP32 to work with peripherals. The use of these is outlined below. 
 
 > [!NOTE]
-> Technically, only I2C and Digital I/O *must* be used with the [wing-combo](https://github.com/Toolauth/wing-combo) wholly or in part as described below. The rest of these protocols are subject to the firmware used, but what is here described their use in the full firmware that the original creators use with the board in the [cardsystem repo](https://github.com/makehaven/cardsystem).
+> Technically, only [I2C](#i2c) and [Digital I/O](#digital-input-output) *must* be used with the [wing-combo](https://github.com/Toolauth/wing-combo) wholly or in part as described below. The rest of these protocols are subject to the firmware used, but what is here described their use in the full firmware that the original creators use with the board in the [cardsystem repo](https://github.com/makehaven/cardsystem).
 
 ## Wifi
 The [wing-combo](https://github.com/Toolauth/wing-combo) uses Wifi as it's main communication channel with the server. All of the communication over wifi is done with API requests (instead of MQTT) as the API requests offer more feedback to sender and reciever for every call, and the full power of web tools to track and diagnose. 

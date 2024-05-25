@@ -10,6 +10,4 @@ This will explain how the device is powered.
 # Simple Use Explanation
 On the [wing-combo](https://github.com/Toolauth/wing-combo) board, there is a sealed Cincon/CFM06S050-E transformer to power the low-voltage circuits and a set of mains-voltage relays to control the tool.
 
-![[sealed on-board 5V transformer, as shown on mouser.com][def]](https://www.mouser.com/images/cincon/images/CFM06S-E_SPL.jpg)
-
-[def]: https://www.mouser.com/ProductDetail/Cincon/CFM06S050-E?qs=w%2Fv1CP2dgqrTjUOBqLmfHg%3D%3D
+[![sealed on-board 5V transformer, as shown on mouser.com](https://www.mouser.com/images/cincon/images/CFM06S-E_SPL.jpg)](https://www.mouser.com/ProductDetail/Cincon/CFM06S050-E?qs=w%2Fv1CP2dgqrTjUOBqLmfHg%3D%3D)

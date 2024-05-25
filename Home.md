@@ -26,5 +26,6 @@ More information needed for use:
 * [Set-Up guide for the board in a controller box](Setup-Guide)
 
 
-This board was designed at and for MakeHaven, a nonprofit community workshop.
+This board was designed at and for MakeHaven. A nonprofit community Fab Lab, Makerspace, workshop in New Haven, Connecticut, USA. A small team of dedicated members and employees worked together to design these boards based on knowledge gained from a legacy system that was in place.
+
 [![Video Thummbnail](img/thumbnail.png)](https://youtu.be/qBZH4NdUpAE?si=CSTqKDHLxYVgVBAT)

@@ -31,6 +31,8 @@ These are all the end-user exposed items, for those who will see this device as 
     * Observe the UUID on an RFID card, and start an authorization request
 * Red/Green LED indicator
     * Feedback for authorization request: showing if request is accepted, denied, or errored
+* Large green indicator light (important indicator, not control)
+    * Indicate SR-latch is active: tool is 'enabled' or currently powered, in a session
 * Buzzer
     * Audio feedback for authorization request: sounding off it request is accepter, denied, or errored
 * Bypass Key 🔑

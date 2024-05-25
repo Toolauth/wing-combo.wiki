@@ -45,7 +45,7 @@ There is one power-only female USB port on the board. [Along with a pair of 5V/G
 General Purpose Input and Ouput is used for some of the essential and low-level control of the [wing-combo](https://github.com/Toolauth/wing-combo) board.
 
 ### Relays (Stage 1 Set & Reset)
-The Twin Set & Reset relays, which make up the quinessential software controlled SR-latch for tool control are directly diven by GPIO pins. 
+The Twin Set & Reset relays, which make up the quinessential software controlled SR-latch for tool control are directly diven by GPIO pins. *Note: when these relays have the SR-latch in the ON state, a large green light will show that the tool is powered.*
 ```yaml
 switch:
   - platform: gpio
@@ -68,7 +68,7 @@ binary_sensor:
         input: true
 ```
 ### Red/Green Bicolor LED
-The binary LED is used to show visual feedback upon RFID card read, and that the tool is in its "enabled" state. 
+The binary LED is used to show visual feedback upon RFID card read. 
 * **RED** light shows a denied RFID authorization request
 * **GREEN** light shows an approved RFID authorization request, and a tool in "enabled" mode
 * **YELLOW** light shows some sort of error upon RFID authorization request

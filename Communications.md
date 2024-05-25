@@ -24,6 +24,14 @@ Several communication protocols are available with an ESP32 to work with periphe
 ## Wifi
 The [wing-combo](https://github.com/Toolauth/wing-combo) uses Wifi as it's main communication channel with the server. All of the communication over wifi is done with API requests (instead of MQTT) as the API requests offer more feedback to sender and reciever for every call, and the full power of web tools to track and diagnose. 
 
+[ESPHome](https://esphome.io/) and [Home Assistant](https://www.home-assistant.io/) use API calls natively to interact and the firmware, as written in in the [cardsystem repo](https://github.com/makehaven/cardsystem). These allow for event driven automations, within their ecosystem.
+
+As the communication is done via HTTPS requests, several benefits are used in this communication:
+* HTTPS ensures TLS encryption of the messages between sender/reciever
+* Data is enclosed as JSON in the body of the message, rather than the URL
+* Common & simple tools, such as [postman](https://www.postman.com/), allow for testing these requests
+
+
 ## Bluetooth
 Bluetooth is not used with the [wing-combo](https://github.com/Toolauth/wing-combo) board.
 

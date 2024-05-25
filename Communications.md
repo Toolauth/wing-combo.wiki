@@ -1,10 +1,5 @@
 <!-- Communications -->
 
-> [!CAUTION]
-> This section is incomplete.
-
-This will explain how the device communicates.
-
 # Core Functionality
 **Communicate with local and remote systems for all functions.** Using a range of communication protocols, the [wing-combo](https://github.com/Toolauth/wing-combo) and its microcontroller communicate with servers and subsystems for complete functionality.
 

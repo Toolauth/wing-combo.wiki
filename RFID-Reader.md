@@ -29,6 +29,10 @@ _important to note: wire color will vary_
 
 As far as we could tell, this is the most-common pin order for I2C connections. Our red PN532 boards have their connections in this order, and made the soldering smooth sailing. However, you'll want to verify this and any DIP switches you may need to flip in order to have the PN532 working properly in I2C mode.
 
+The location of both JST connectors for I2C communication are shown below. The RFID card reader can use either connector.
+
+![I2C hookup location](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/map/location-i2c.png)
+
 ## logical diagram
 The image below describes the RFID reader section of the firmware, as used by the board's creators in [ESPHome](https://esphome.io/). Of course, other control structures could be used; but this is the one that we work with. Use at your own discretion.
 ![logic diagram, RFID reader](./img/reader.png)

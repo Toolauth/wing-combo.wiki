@@ -24,3 +24,7 @@ More information needed for use:
 * [Basic Breakdown of Standard Use](Standard-Use)
 * [Overview of Firmware, hello-world and more](Firmware)
 * [Set-Up guide for the board in a controller box](Setup-Guide)
+
+
+This board was designed at and for MakeHaven, a nonprofit community workshop.
+[![Video Thummbnail](img/thumbnail.png)](https://youtu.be/qBZH4NdUpAE?si=CSTqKDHLxYVgVBAT)

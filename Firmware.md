@@ -27,7 +27,7 @@ Download the [folder of this sketch and its libraries](https://github.com/Toolau
 > [!WARNING]
 > This version is under development
 
-We'll put something here when wee have it. 
+We'll put something here when we have it. 
 For now, [here](https://github.com/Toolauth/wing-combo/tree/main/hello-world-firmware/python) is the empty folder...
 
 # Main Firmware

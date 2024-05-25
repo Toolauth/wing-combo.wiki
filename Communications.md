@@ -28,7 +28,7 @@ As the communication is done via HTTPS requests, several benefits are used in th
 
 
 ## Bluetooth
-Bluetooth is not used with the [wing-combo](https://github.com/Toolauth/wing-combo) board.
+Bluetooth is not used with the [wing-combo](https://github.com/Toolauth/wing-combo) board. (Even though it is availble with most every ESP32 based board.)
 
 ## I2C
 The ADE7953 current sensor chip uses I2C to communicate with the microcontroller. *This is hardwired into the board itself, and cannot change.*

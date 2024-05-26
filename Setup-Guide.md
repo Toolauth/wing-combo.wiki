@@ -13,6 +13,6 @@ The [wing-combo](https://github.com/Toolauth/wing-combo) board will need to be e
 ## SVG layout
 Here is an SVG layout drawn to scale, with various layers to explain the layout of the box as intended by the designers. This design was made in [Inkscape](https://inkscape.org/), and should likely be viewed in that (free) software to best see layer names and other supporting information.
 
-Laser cutting (or paper printing) 1:1 size drill or layout guides is likely to be very helpful in making consistent encolsures. 
+Laser cutting (or paper printing) 1:1 size drill or layout guides is likely to be very helpful in making consistent encolsures.  You can right-click on the svg below and save-as, or checkout this file [here](https://github.com/Toolauth/wing-combo/blob/main/docs/img/box-layout.svg).
 
 ![SVG design layout](https://raw.githubusercontent.com/Toolauth/wing-combo/b0da13c55c22034714b2ff014cb1f9de52f943a3/docs/img/box-layout.svg)

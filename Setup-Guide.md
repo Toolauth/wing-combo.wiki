@@ -4,3 +4,15 @@
 > This section is incomplete.
 
 This will explain how to set up the [wing-combo](https://github.com/Toolauth/wing-combo) board and accessories into a complete tool controller box.
+
+# Box Layout
+The [wing-combo](https://github.com/Toolauth/wing-combo) board will need to be enclosed in a weatherproof electrical box, such as the one shown below. The various buttons, lights and other pieces will need cutouts and attachments to the [wing-combo](https://github.com/Toolauth/wing-combo) board inside the box.
+
+![8" x 6" outdoor weatherproof electrical box](https://ironforgetools.com/cdn/shop/products/2f1dd998-70d0-574b-9072-c7e29851a1e2_540x@2x.jpg?v=1668621324)
+
+## SVG layout
+Here is an SVG layout drawn to scale, with various layers to explain the layout of the box as intended by the designers. This design was made in [Inkscape](https://inkscape.org/), and should likely be viewed in that (free) software to best see layer names and other supporting information.
+
+Laser cutting (or paper printing) 1:1 size drill or layout guides is likely to be very helpful in making consistent encolsures. 
+
+![SVG design layout](https://raw.githubusercontent.com/Toolauth/wing-combo/b0da13c55c22034714b2ff014cb1f9de52f943a3/docs/img/box-layout.svg)

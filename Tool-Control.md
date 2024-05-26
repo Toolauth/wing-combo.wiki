@@ -11,6 +11,13 @@ In order to control a tool, add an appropriate contactor and use it to link the 
 
 The firmware for a board like this is extremely important. While this project does not guarantee a certain firmware, you can go look at the logic we generally use with [ESPHome](https://esphome.io/) on the [firmware](Firmware) page.
 
+> [!WARNING]
+> The box shown below is from a previous version. Shown for impression, not instructions.
+
+Control of the tool is primarily done through the RFID reader and large buttons on the surface of the control box. These all extend from the [wing-combo](https://github.com/Toolauth/wing-combo) board. 
+
+![tool-control box front, showing controls](./img/box-front.jpg)
+
 # Three Stages of Relays
 Three layers of relays work to coordinate control of the tool. More details on each of the layers are provided below.
 

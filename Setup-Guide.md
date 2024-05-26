@@ -10,7 +10,7 @@ The [wing-combo](https://github.com/Toolauth/wing-combo) board will need to be e
 
 ![8" x 6" outdoor weatherproof electrical box](https://ironforgetools.com/cdn/shop/products/2f1dd998-70d0-574b-9072-c7e29851a1e2_540x@2x.jpg?v=1668621324)
 
-These boxes wuickly fill up with components so it is suggested that you follow the layout instructions below. Here is a retrofit of an older box, just so you can see how jammed with parts these can become. 
+These boxes quickly fill up with components so it is suggested that you follow the layout instructions below. Here is a retrofit of an older box, just so you can see how jammed with parts these can become. 
 
 > [!WARNING]
 > The box shown below is from a previous version. Shown for impression, not instructions.

@@ -5,7 +5,7 @@
 
 This will explain how the feather boards fit into the [wing-combo](https://github.com/Toolauth/wing-combo) board.
 
-A compliant [Adafruit Feather](https://learn.adafruit.com/adafruit-feather/feather-specification) microcontroler board will be able to seat in the yellow rectangle shown below. The pinout of theseboards is fixed in the specifiction, so any [Adafruit Feather](https://learn.adafruit.com/adafruit-feather/feather-specification) board should work the same. This is our master plan to try and avoid obsolescence. 
+A compliant [Adafruit Feather](https://learn.adafruit.com/adafruit-feather/feather-specification) microcontroler board will be able to seat in the yellow rectangle shown below. The pinout of these boards is fixed in the specifiction, so any [Adafruit Feather](https://learn.adafruit.com/adafruit-feather/feather-specification) board should work the same. This is our master plan to try and avoid obsolescence. A bit thank you to [Adafruit](https://www.adafruit.com/) ❤️. 
 
 ![feather baord seat location](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/map/location-feather-seat.png)
 

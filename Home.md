@@ -10,7 +10,7 @@ https://docs.github.com/en/get-started/writing-on-github/getting-started-with-wr
 
 ![Combined use feather wing, front and back.](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/offset-rt-both.png)
 
-This **Combined Use Feather Wing board** is the main flagship of the _Toolauth_ project. It is designed to be a compliant [Adafruit Feather Wing](https://learn.adafruit.com/adafruit-feather/feather-specification) so that any microcontroller that is also compliant with the Feather specification may act as the processing unit and provide network communication.
+This **Combined Use Feather Wing board** is the main flagship of the [_Toolauth_ project](https://github.com/Toolauth/site). It is designed to be a compliant [Adafruit Feather Wing](https://learn.adafruit.com/adafruit-feather/feather-specification) so that any microcontroller that is also compliant with the Feather specification may act as the processing unit and provide network communication.
 
 The circuit board can:
 * [control power to a tool with a series of relays](Tool-Control)

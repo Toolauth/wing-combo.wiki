@@ -10,9 +10,17 @@ The [wing-combo](https://github.com/Toolauth/wing-combo) board will need to be e
 
 ![8" x 6" outdoor weatherproof electrical box](https://ironforgetools.com/cdn/shop/products/2f1dd998-70d0-574b-9072-c7e29851a1e2_540x@2x.jpg?v=1668621324)
 
+These boxes wuickly fill up with components so it is suggested that you follow the layout instructions below. Here is a retrofit of an older box, just so you can see how jammed with parts these become.
+
+![open control box, showing wing-combo and other components](./img/box-open.jpg)
+
 ## SVG layout
 Here is an SVG layout drawn to scale, with various layers to explain the layout of the box as intended by the designers. This design was made in [Inkscape](https://inkscape.org/), and should likely be viewed in that (free) software to best see layer names and other supporting information.
 
 Laser cutting (or paper printing) 1:1 size drill or layout guides is likely to be very helpful in making consistent encolsures.  You can right-click on the svg below and save-as, or checkout this file [here](https://github.com/Toolauth/wing-combo/blob/main/docs/img/box-layout.svg).
 
 ![SVG design layout](https://raw.githubusercontent.com/Toolauth/wing-combo/b0da13c55c22034714b2ff014cb1f9de52f943a3/docs/img/box-layout.svg)
+
+This layout should give something (a bit more organized than) like the box front shown below:
+
+![tool-control box front, showing controls](./img/combo-front.jpg)

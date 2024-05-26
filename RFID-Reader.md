@@ -16,10 +16,12 @@ For this project, the RFID reader was selected as a cheap, off-the-shelf retail 
 
 We just buy our PN532 boards from Amazon. [Here](https://www.amazon.com/s?k=pn532+module) is a pre-formatted Amazon search. We get the seemingly ubiquitous red-square boards, but any that connect a PN532 via I2C over a 4-pin JST connection should work.
 
+![RFID board](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/parts/pn532-board.jpg)
+
 The 4-pin JST connectors that these boards use are really hard to put in backwards (provided they are soldered in right). You can use either of the two I2C connections on the [wing-combo](https://github.com/Toolauth/wing-combo) board; but they are also **the only connectors where the 4-pin JST should fit** on the [wing-combo](https://github.com/Toolauth/wing-combo) board. 
 
 ## I2C pinout
-We connected the pins in this order on the JST connector:
+We connected the pins in this order on the 4-pin JST 2.0 connector:
 >1. Ground [GND]  -------> black wire
 >2. 3.3 volts [3V3] -------> red wire
 >3. SDA ------------------> white wire

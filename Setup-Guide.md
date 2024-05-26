@@ -23,4 +23,4 @@ Laser cutting (or paper printing) 1:1 size drill or layout guides is likely to b
 
 This layout should give something (a bit more organized than) like the box front shown below:
 
-![tool-control box front, showing controls](./img/combo-front.jpg)
+![tool-control box front, showing controls](./img/box-front.jpg)

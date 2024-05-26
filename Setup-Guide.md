@@ -10,7 +10,10 @@ The [wing-combo](https://github.com/Toolauth/wing-combo) board will need to be e
 
 ![8" x 6" outdoor weatherproof electrical box](https://ironforgetools.com/cdn/shop/products/2f1dd998-70d0-574b-9072-c7e29851a1e2_540x@2x.jpg?v=1668621324)
 
-These boxes wuickly fill up with components so it is suggested that you follow the layout instructions below. Here is a retrofit of an older box, just so you can see how jammed with parts these become.
+These boxes wuickly fill up with components so it is suggested that you follow the layout instructions below. Here is a retrofit of an older box, just so you can see how jammed with parts these can become. 
+
+> [!WARNING]
+> The box shown below is from a previous version. Shown for impression, not instructions.
 
 ![open control box, showing wing-combo and other components](./img/box-open.jpg)
 
@@ -21,6 +24,9 @@ Laser cutting (or paper printing) 1:1 size drill or layout guides is likely to b
 
 ![SVG design layout](https://raw.githubusercontent.com/Toolauth/wing-combo/b0da13c55c22034714b2ff014cb1f9de52f943a3/docs/img/box-layout.svg)
 
-This layout should give something (a bit more organized than) like the box front shown below:
+This layout should give something like the box front shown below. Experience has taught us that a consistent layout of these control boxes make them much more understandable to the end-user who make not care about the technology inside the box ~ they just want to get to the tool they guard.
+
+> [!WARNING]
+> The box shown below is from a previous version. Shown for impression, not instructions.
 
 ![tool-control box front, showing controls](./img/box-front.jpg)

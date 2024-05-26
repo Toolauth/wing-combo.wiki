@@ -19,6 +19,15 @@ Location of the sealed transformer is shown below:
 
 ![E-Stop hookup location](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/map/location-5v-power.png)
 
+# 5 Volts Available
+There is one power-only female USB port on the board. This exists so that low-power daughter boards (perhaps for managing an [e-paper displays](https://esphome.io/components/display/waveshare_epaper.html)) can be added without impacting the limited computing power of one microcontroller.
+
+![USB connections](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/map/location-power-usb.png)
+
+There is also a solderable conneciton for 5V and Ground, in case that is helpful. There is no forseen use for this, it is just good to have for the future...
+
+![5V/ GND solder connections](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/map/location-power-solder.png)
+
 # Mains Input
 Power from the supply mains needs attached in the location shown below. The 'H' location is for the Hot wire (USA: Black/Red wire). The 'N' location is for the neutral wire (USA: White wire). for Two-phase power the L1 and L2 lines can input to these same locations indescriminately. Other localities will need to cross-reference these connections.
 

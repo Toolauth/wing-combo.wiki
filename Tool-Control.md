@@ -14,10 +14,9 @@ The firmware for a board like this is extremely important. While this project do
 # Three Stages of Relays
 Three layers of relays work to coordinate control of the tool. More details on each of the layers are provided below.
 
-Considering the several inputs to control the tool, the following logic diagram may help clarify the various ways that the tool can be turned ON or OFF. All controls to start the tool are in the green area, including the Stage 1 `set` relay needed for the ESP32 to 'enable' the tool. All the controls to stop the tool are in the red area, including the Stage 1 `reset` relay needed to end an 'enable' session, or timeout the tool. The stage two relay is represented in the magenta, SR-Latch area. By extension, the stage 3 contactor is equivalent to the 'Tool' as shown here.
+Considering the several inputs to control the tool, the following logic diagram may help clarify the various ways that the tool can be turned ON or OFF. All controls to start the tool are in the green area, including the Stage 1 `SET` relay needed for the ESP32 to 'enable' the tool. All the controls to stop the tool are in the red area, including the Stage 1 `RESET` relay needed to end an 'enable' session, or timeout the tool. The stage two relay is represented in the magenta, SR-Latch area. By extension, the stage 3 contactor is equivalent to the 'Tool' as shown here.\
+
 ![logic diagram, tool-control inputs](./img/logic.png)
-
-
 
 ## Stage 1 || S-R Relays
 Two relays that are actived directly by the microcontroller. They act as the `SET` and `RESET` controls of a classic [set-reset latch](https://en.wikipedia.org/wiki/Flip-flop_(electronics)#Simple_set-reset_latches) that enables the tool to be turned on. This stage is also able to interrupted by the E-Stops.

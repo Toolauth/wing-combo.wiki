@@ -11,13 +11,19 @@ In order to control a tool, add an appropriate contactor and use it to link the 
 
 The firmware for a board like this is extremely important. While this project does not guarantee a certain firmware, you can go look at the logic we generally use with [ESPHome](https://esphome.io/) on the [firmware](Firmware) page.
 
+> [!WARNING]
+> The box shown below is from a previous version. Shown for impression, not instructions.
+
+Control of the tool is primarily done through the RFID reader and large buttons on the surface of the control box. These all extend from the [wing-combo](https://github.com/Toolauth/wing-combo) board. 
+
+![tool-control box front, showing controls](./img/box-front.jpg)
+
 # Three Stages of Relays
 Three layers of relays work to coordinate control of the tool. More details on each of the layers are provided below.
 
-Considering the several inputs to control the tool, the following logic diagram may help clarify the various ways that the tool can be turned ON or OFF. All controls to start the tool are in the green area, including the Stage 1 `set` relay needed for the ESP32 to 'enable' the tool. All the controls to stop the tool are in the red area, including the Stage 1 `reset` relay needed to end an 'enable' session, or timeout the tool. The stage two relay is represented in the magenta, SR-Latch area. By extension, the stage 3 contactor is equivalent to the 'Tool' as shown here.
+Considering the several inputs to control the tool, the following logic diagram may help clarify the various ways that the tool can be turned ON or OFF. All controls to start the tool are in the green area, including the Stage 1 `SET` relay needed for the ESP32 to 'enable' the tool. All the controls to stop the tool are in the red area, including the Stage 1 `RESET` relay needed to end an 'enable' session, or timeout the tool. The stage two relay is represented in the magenta, SR-Latch area. By extension, the stage 3 contactor is equivalent to the 'Tool' as shown here.\
+
 ![logic diagram, tool-control inputs](./img/logic.png)
-
-
 
 ## Stage 1 || S-R Relays
 Two relays that are actived directly by the microcontroller. They act as the `SET` and `RESET` controls of a classic [set-reset latch](https://en.wikipedia.org/wiki/Flip-flop_(electronics)#Simple_set-reset_latches) that enables the tool to be turned on. This stage is also able to interrupted by the E-Stops.

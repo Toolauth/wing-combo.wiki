@@ -11,6 +11,14 @@ A dedicated chip, the `ADE7953`, continuously monitors the electric current used
 
 With regard to the varying intervals of measurement: When the tool is in operation, the current is tracked many times a second. When the tool is off, the measurements happen every few minutes (as a heartbeat status check). 
 
+The CT clamp sensor showm below pluggs into the 3mm jacks on the board [Hot/L1, is the primary]. A single [not both] current-carrying wire of the tool is then passed through the center of the clamp so that it can measure the electric current used by the tool itself. *There are many variants of these clamps, but the only defining properties needed are an approximately appropriate Amps-to-Volts scale and the 3mm/0.125in jack.*
+
+![CT clamp, as shown on Amazon.com](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/parts/current-clamp.jpg)
+
+The CT clamp shown above will allmost-always plug into the `Hot/L1` plug on the board. As this is the most common connection point there are also a pair of solderable connection holes, in case they are needed. *However, we expect that the plug-in CT clamp will be much more common.*
+
+![Location to plug in the CT current clamp](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/map/location-current-a.png)
+
 > [!IMPORTANT]
 > Everything below describes the [cardsystem](https://github.com/makehaven/cardsystem)/ESPHome [firmware](Firmware.md) the original creators use with this board. You may use it as inspiration for other applications, but the operation of the [wing-combo](https://github.com/Toolauth/wing-combo) does not strictly require this.
 

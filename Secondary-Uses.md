@@ -6,23 +6,22 @@
 We know that this hardware can be more generally useful than for its purpose as designed. 
 Below are some of the uses that we know of (and maaybe use). 
 
-# Door Access (Active)
-Here, you can use the [wing-combo](https://github.com/Toolauth/wing-combo) board to directly power a solenoid that control's the locking/ unlocking of a door. This use case does not need any current sensing and will jumper shut several of the buttons to operate without manual input from a user. 
-
-<!-- ## Connections to enable
-***** Used nearly as intended as a tool, follow most labels
-***** SW: requires 'set' and 'reset' relays to open/close door
-- Jumper shut as labeled: G.btn, R.btn, (both)EStpA, (both)EStpB
-- Use G.light as normal to indicate when door is open-able
-- Connect solenoid across OUT screw terminals
-
-## Diagram to show hookup -->
-
 # Door Access (Passive)
 > [!NOTE]
-> This use is not recommended. Use an [Olimex EVB](https://www.olimex.com/Products/IoT/ESP32/ESP32-EVB/open-source-hardware), [Olimex POE](https://www.olimex.com/Products/IoT/ESP32/ESP32-POE/open-source-hardware), or some other simpler board.
+> Use an [Olimex EVB](https://www.olimex.com/Products/IoT/ESP32/ESP32-EVB/open-source-hardware), [Olimex POE](https://www.olimex.com/Products/IoT/ESP32/ESP32-POE/open-source-hardware), or some other simpler board. The [wing-combo](https://github.com/Toolauth/wing-combo) board is overkill for this.
 
-This uses the [wing-combo](https://github.com/Toolauth/wing-combo) board in an unusual way: to connect two wires as a switch. 
+This uses the [wing-combo](https://github.com/Toolauth/wing-combo) board in an unusual way: to connect two wires as a switch. With this configuration, the [wing-combo](https://github.com/Toolauth/wing-combo) board simply connects the wires attached in the "Door" terminals - no power is applied. This means that you've basically gotten a smart relay out of the [wing-combo](https://github.com/Toolauth/wing-combo) board.
+
+## Conenctions to enable
+There are labels on the bottom silkscreen to help with this configuration. 
+
+Jumper the following items:
+- A to A (EStp2, stage 1)
+- B to B (EStp1, stage 1)
+- C to C (R.btn)
+- D to D (G.btn)
+
+Then, you can connect the wires into the two terminals labeled "Door" on the bottom silkscreen.
 
 <!-- ## Connections to enable
 Passive Door Control [when contact between wires is all that is needed]
@@ -38,5 +37,31 @@ Passive Door Control [when contact between wires is all that is needed]
         (or a parallel reverse-bias diode may allow LED light use)
 - Connect door-actvation wires as labled on back of board
       pins labeld with '*DOOR' [bottom] EStpA & [top] OUT
+
+## Diagram to show hookup -->
+
+
+# Door Access (Active)
+Here, you can use the [wing-combo](https://github.com/Toolauth/wing-combo) board to directly power a solenoid that control's the locking/ unlocking of a door. This use case does not need any current sensing and will jumper shut several of the buttons to operate without manual input from a user. 
+
+## Connections to enable
+There are labels on the bottom silkscreen to help with this configuration. 
+
+Jumper the following items:
+- A to A (EStp2, stage 1)
+- B to B (EStp1, stage 1)
+- C to C (R.btn)
+
+> [!WARNING]
+> Ensure the current drawn by the solenoid is less than the fused 4.0 amps limit on the [wing-combo](https://github.com/Toolauth/wing-combo) board.
+
+Then connect the powered solenoid in the two screw terminals labeled "D" on the bottom silkscreen (G.btn, on top silkscreen). This will apply (fused) mains voltage to the solenoid. 
+
+<!-- ## Connections to enable
+***** Used nearly as intended as a tool, follow most labels
+***** SW: requires 'set' and 'reset' relays to open/close door
+- Jumper shut as labeled: G.btn, R.btn, (both)EStpA, (both)EStpB
+- Use G.light as normal to indicate when door is open-able
+- Connect solenoid across OUT screw terminals
 
 ## Diagram to show hookup -->

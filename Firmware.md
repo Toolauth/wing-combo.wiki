@@ -31,8 +31,6 @@ We'll put something here when we have it.
 For now, [here](https://github.com/Toolauth/wing-combo/tree/main/hello-world-firmware/python) is the empty folder...
 
 # Main Firmware
-The main firmware is much more complex than any of the `hello world` examples. The full firmware that the original creators use with the board isn't even in this repo: it is in the [cardsystem repo](https://github.com/makehaven/cardsystem). You can go there to learn more. Here, we have a basic logical flowchart to show what we do in that firmware, without going into much of the more technical details. 
+The main firmware is more complex than any of the `hello world` examples. The full firmware that the original creators use with the board isn't even in this repo: it is in the [cardsystem repo](https://github.com/makehaven/cardsystem). You can go there to learn more.
 
-## Logical Diagram
-The image below describes the main firmware, as used by the board's creators in [ESPHome](https://esphome.io/). Of course, other control structures could be used; but this is the one that we work with. Use at your own discretion.
-![logic diagram, tool-control inputs](./img/combo-wing.png)
+Originally, we had written complex firmware with timeouts and delays for use with ESPHome. But, it turned out to not be where ESPHome really shines. Instead, we have migrated most fo the complex control logic of the tool authorization into Home Assistant, where it can use the better computational hardware to manage these tasks. This streamlines the firmware needed in ESPHome, and makes it much more stable.

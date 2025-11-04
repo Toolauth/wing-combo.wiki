@@ -43,6 +43,13 @@ There is one unused 6-pin JST header for SPI communication on the [wing-combo](h
 ## USB
 The Microcontroller's USB port is the primary programming interface for the board. It can also be a useful venue for logging while setting up the microcontroller/ [wing-combo](https://github.com/Toolauth/wing-combo) board.
 
+> [!CAUTION] 
+> **TL;DR:** Once you power the Wing-Combo with AC, never connect a USB from it (or daughter-boards) into your computer. 
+>
+> Once the Wing-Combo board is connected to AC power, there is a non-zero chance that connecting a USB cable from the Feather or `USB-Power` to your computer could kill a computer. There are lots of unshielded contact points that present risky opportunities for bad luck.
+> Back voltage events from the Feather can be made less-likely by disconnecting the `J24` jumper, but it remains a risk. 
+
+
 ## Digital Input/ Output
 General Purpose Input and Ouput is used for some of the essential and low-level control of the [wing-combo](https://github.com/Toolauth/wing-combo) board.
 
@@ -51,10 +58,10 @@ The twin `SET` and `RESET` relays, which make up the quinessential software cont
 ```yaml
 switch:
   - platform: gpio
-    pin: GPIO17
+    pin: GPIO17 #A1
     name: "reset relay"
   - platform: gpio
-    pin: GPIO16
+    pin: GPIO18 #A0
     name: "set relay"
 ```
 Connection for the two stage 1 relays are already hardwired in place, therefore not shown. However, the relays are in the surrounding images as light blue rectangles.
@@ -67,9 +74,11 @@ binary_sensor:
     id: bypass
     name: "bypass key"
     pin:
-      number: GPIO26
+      number: GPIO8 #A5
+      inverted: true
       mode:
         input: true
+        pullup: false
 ```
 ![bypass key](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/parts/key-switch.jpg)
 ![bypass key location](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/map/location-bypass-key.png)
@@ -85,10 +94,10 @@ This Bicolor LED connects to a small screw terminal block on the [wing-combo](ht
 light:
   - platform: status_led
     name: "Red LED"
-    pin: GPIO32
+    pin: GPIO5
   - platform: status_led
     name: "Green LED"
-    pin: GPIO33
+    pin: GPIO6
 ```
 ![bicolor LED](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/parts/led.jpg)
 
@@ -100,7 +109,7 @@ The buzzer is used to provide audio feedback to indicate successful card read, a
 ```yaml
 output:
   - platform: ledc
-    pin: GPIO5
+    pin: GPIO16 #A2
     id: rtttl_out
 rtttl:
   output: rtttl_out
@@ -121,7 +130,7 @@ binary_sensor:
   - platform: gpio
     name: "1st E-Stop"
     pin:
-      number: GPIO27
+      number: GPIO13
       inverted: true
       mode:
         input: true
@@ -129,7 +138,7 @@ binary_sensor:
   - platform: gpio
     name: "2nd E-Stop"
     pin:
-      number: GPIO14
+      number: GPIO12
       inverted: true
       mode:
         input: true
@@ -142,3 +151,15 @@ Wiring diagram for low-voltage indicator LED and E-Stop sensing circuit. These a
 Location for E-Stop hookup on the PCB is shown below. Blue arrows note high-voltage connections for each E-Stop.
 
 ![E-Stop hookup location](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/map/location-two-estop.png)
+
+### Bin-Cur | Binary Current sensing
+
+We've found that measuring current with the ADE7953 can be a little tricky, so we've added a secondary plan. You can attach any 5-volt tolerant way to observe AC current with a binary output. That way you can have a much-simpler programming path to monitor electrical current usage. The **bin-cur** connector has three pins: 5v, signal and ground, but you don't need to use all of them. 
+
+> [!TIP]
+> We like using any variant of the [M3050 AC Current Switch](https://a.co/d/0UnL5hT) because it is relatively cheap, and easy to use.
+> 
+> Connect the M3050's `k1` to Signal and `k2` to Ground and you're ready. Set the threshold with the trim potentiometer and you've got a super-simple self-powered AC monitoring solution.
+
+![M3050 on Amazon](https://m.media-amazon.com/images/I/51NYao2gClL._SL1500_.jpg)
+![bin-cur hookup location](https://raw.githubusercontent.com/Toolauth/wing-combo/main/docs/img/map/location-bin-cur.png)

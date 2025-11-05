@@ -30,3 +30,6 @@ This layout should give something like the box front shown below. Experience has
 > The box shown below is from a previous version. Shown for impression, not instructions.
 
 ![tool-control box front, showing controls](./img/box-front.jpg)
+
+## Components needed for full box (and one E-Stop)
+Here is [a static list](https://docs.google.com/spreadsheets/d/e/2PACX-1vQx1wcQO3l6kyMTrL9U4M6z8WOFViwxYuTqYUnUNsPUkAb6cvC8MKGRzZKRZ503wdM1rsT4BbKCUYNF/pubhtml?gid=1427460425&single=true) with all the components needed to build a full controller box with one E-Stop. 

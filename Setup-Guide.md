@@ -33,3 +33,5 @@ This layout should give something like the box front shown below. Experience has
 
 ## Components needed for full box (and one E-Stop)
 Here is [a static list](https://docs.google.com/spreadsheets/d/e/2PACX-1vQx1wcQO3l6kyMTrL9U4M6z8WOFViwxYuTqYUnUNsPUkAb6cvC8MKGRzZKRZ503wdM1rsT4BbKCUYNF/pubhtml?gid=1427460425&single=true) with all the components needed to build a full controller box with one E-Stop. 
+
+Here is [a DigiKey list](https://www.digikey.com/en/mylists/list/0LOAHFESQ5) that shows all the components that are needed when setting up a wing-combo board, after most of the PCB Assembly has been done by a Fab House. Mostly, this is just soldering in the AC/DC power supply and the seat for the stage2 Relay. You can then seat whatever relay you like in place. 
